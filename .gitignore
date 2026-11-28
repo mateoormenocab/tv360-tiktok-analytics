@@ -1,0 +1,11 @@
+.env
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.pyc

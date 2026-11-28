@@ -1,0 +1,633 @@
+{
+ "account": "netflixlat",
+ "window_start": "2024-09-11",
+ "window_end": "2024-09-20",
+ "run_id": "EdKUCV1Brrf6mO2jE",
+ "extracted_at_utc": "2026-10-23T16:56:05.806Z",
+ "actor_input": {
+  "profiles": [
+   "netflixlat"
+  ],
+  "profileScrapeSections": [
+   "videos"
+  ],
+  "profileSorting": "latest",
+  "resultsPerPage": 4,
+  "oldestPostDateUnified": "2024-09-11",
+  "newestPostDate": "2024-09-20",
+  "excludePinnedPosts": true,
+  "shouldDownloadVideos": false,
+  "shouldDownloadCovers": false,
+  "shouldDownloadSlideshowImages": false,
+  "shouldDownloadAvatars": false,
+  "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+  "commentsPerPost": 0,
+  "maxFollowersPerProfile": 0,
+  "maxFollowingPerProfile": 0
+ },
+ "items": [
+  {
+   "id": "7414560946577771782",
+   "text": "Mucho ritmo, mucha espuma, mucho baile. Ellos son... ¡Saborígenes! Conócelos en 'Technoboys', ya disponible. Solo en Netflix. #Technoboys #Merengue #Baile #Ritmo #Techno #BoyBand #Videoclip #Musica #Peliculas #Netflix #ParaTi ",
+   "textLanguage": "es",
+   "createTime": 1726337003,
+   "createTimeISO": "2024-09-14T18:03:23.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "Enjabóname bebé. Saborígenes. Technoboys.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v58.tiktokcdn.com/video/tos/useast2a/tos-useast2a-v-27dcd7/oYTfefAmIQKVflAKnn3hLM9JLIieIVA8ASBWHM/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=GcDrcInz7ThpDMFGXq8Zmo&mime_type=audio_mpeg&rc=ajhkOnE5cnV2dTMzNzU8M0BpajhkOnE5cnV2dTMzNzU8M0A2aW1sMmRzc2ZgLS1kMTZzYSM2aW1sMmRzc2ZgLS1kMTZzcw%3D%3D&vvpl=1&l=20261024005610D93BFBFF8DF15D78B5F6&VExpiration=1792861103&VSignature=HFJQLC_tI9KuTaxH34U68g&btag=e00050000&sp_exp=hash_v0",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=f5eff01b&x-expires=1792944000&x-signature=tKkYnXWE1MdiWgtjyocNLQphydU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=f5eff01b&x-expires=1792944000&x-signature=tKkYnXWE1MdiWgtjyocNLQphydU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+    "musicId": "7414560969018460934"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7414560946577771782",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 133,
+    "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/e611c3a05a114de1ac0772ccda872211_1726337005~tplv-tiktokx-origin.image?dr=14575&x-expires=1792944000&x-signature=87yMtuXXxp5R11nwhXozBjxbnRQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16-webapp.tiktok.com/54d4e1db5a0da7f278f4b787c5c69b6a/6ade352f/video/tos/useast2a/tos-useast2a-v-0068/fe8d3193bf2044218815db15879c208b/?a=1988&bti=ODszNWYuMDE6&&bt=3157&ft=-ElcomH1PD12Ng.9Bn-UxhG2NY6e3wv25AcAp&mime_type=video_mp4&rc=M3lpc3E5cnJ2dTMzNzczM0BpM3lpc3E5cnJ2dTMzNzczM0A0LWxlMmRjcmZgLS1kMTZzYSM0LWxlMmRjcmZgLS1kMTZzcw%3D%3D&l=20261024005610D93BFBFF8DF15D78B5F6&btag=e00050000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16-webapp.tiktok.com/54d4e1db5a0da7f278f4b787c5c69b6a/6ade352f/video/tos/useast2a/tos-useast2a-v-0068/fe8d3193bf2044218815db15879c208b/?a=1988&bti=ODszNWYuMDE6&&bt=3157&ft=-ElcomH1PD12Ng.9Bn-UxhG2NY6e3wv25AcAp&mime_type=video_mp4&rc=M3lpc3E5cnJ2dTMzNzczM0BpM3lpc3E5cnJ2dTMzNzczM0A0LWxlMmRjcmZgLS1kMTZzYSM0LWxlMmRjcmZgLS1kMTZzcw%3D%3D&l=20261024005610D93BFBFF8DF15D78B5F6&btag=e00050000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16-webapp.tiktok.com/a229ed23fe37f0d2e8fdef6d8a721bbb/6ade352f/video/tos/useast2a/tos-useast2a-v-0068/a08139389751402e99869063327a9406/?a=1988&bti=ODszNWYuMDE6&&bt=3157&ft=-ElcomH1PD12Ng.9Bn-UxhG2NY6e3wv25AcAp&mime_type=video_mp4&rc=M3lpc3E5cnJ2dTMzNzczM0BpM3lpc3E5cnJ2dTMzNzczM0A0LWxlMmRjcmZgLS1kMTZzYSM0LWxlMmRjcmZgLS1kMTZzcw%3D%3D&l=20261024005610D93BFBFF8DF15D78B5F6&btag=e00050000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:whisper_lid",
+      "tiktokLink": "https://v16-webapp.tiktok.com/a229ed23fe37f0d2e8fdef6d8a721bbb/6ade352f/video/tos/useast2a/tos-useast2a-v-0068/a08139389751402e99869063327a9406/?a=1988&bti=ODszNWYuMDE6&&bt=3157&ft=-ElcomH1PD12Ng.9Bn-UxhG2NY6e3wv25AcAp&mime_type=video_mp4&rc=M3lpc3E5cnJ2dTMzNzczM0BpM3lpc3E5cnJ2dTMzNzczM0A0LWxlMmRjcmZgLS1kMTZzYSM0LWxlMmRjcmZgLS1kMTZzcw%3D%3D&l=20261024005610D93BFBFF8DF15D78B5F6&btag=e00050000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/e611c3a05a114de1ac0772ccda872211_1726337005~tplv-tiktokx-origin.image?dr=14575&x-expires=1792944000&x-signature=87yMtuXXxp5R11nwhXozBjxbnRQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+   },
+   "diggCount": 9050,
+   "shareCount": 1022,
+   "playCount": 293700,
+   "collectCount": 601,
+   "commentCount": 216,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "technoboys",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "merengue",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "baile",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "ritmo",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "techno",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "boyband",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "videoclip",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "musica",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "peliculas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parati",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7414250987679943941",
+   "text": "Mil cosas deberían quedarse en los 90, pero ellos no. 'Technoboys', ya disponible. Solo en Netflix. #Technoboys #90smusic #Boyband #90sPopTour #LuisGerardoMendez #Musica #Karaoke #Peliculas #Netflix #ParaTi #fyp ",
+   "textLanguage": "es",
+   "createTime": 1726264838,
+   "createTimeISO": "2024-09-13T22:00:38.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "Amor robótico. Technoboys.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v45.tiktokcdn.com/f3358bda224b41bfa129a1f4e12e3c62/6adce393/video/tos/useast2a/tos-useast2a-v-27dcd7/owgL6D5KECJKwIAUfBtEkYYAoEDJQAFUmkB2jf/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=GcDrcInz7ThpDMFGXq8Zmo&mime_type=audio_mpeg&rc=ajtrZ3k5cjVldTMzNzU8M0BpajtrZ3k5cjVldTMzNzU8M0BlZGZsMmRrYGZgLS1kMTZzYSNlZGZsMmRrYGZgLS1kMTZzcw%3D%3D&vvpl=1&l=20261024005610D93BFBFF8DF15D78B5F6&btag=e00055000&sp_exp=hash_v0",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=f5eff01b&x-expires=1792944000&x-signature=tKkYnXWE1MdiWgtjyocNLQphydU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=f5eff01b&x-expires=1792944000&x-signature=tKkYnXWE1MdiWgtjyocNLQphydU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+    "musicId": "7414251030970059525"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7414250987679943941",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 105,
+    "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/fe67c3e83e694b2590873933f23aa535_1726264840~tplv-tiktokx-origin.image?dr=14575&x-expires=1792944000&x-signature=9cRG6%2FOv21%2FsxkNhiXwuI87JiOM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/fe67c3e83e694b2590873933f23aa535_1726264840~tplv-tiktokx-origin.image?dr=14575&x-expires=1792944000&x-signature=9cRG6%2FOv21%2FsxkNhiXwuI87JiOM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+   },
+   "diggCount": 5520,
+   "shareCount": 272,
+   "playCount": 186700,
+   "collectCount": 383,
+   "commentCount": 91,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "technoboys",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "90smusic",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "boyband",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "90spoptour",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "luisgerardomendez",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "musica",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "karaoke",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "peliculas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parati",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7416791091111791877",
+   "text": "Ver a #Kemonito cosiendo su trajecito me hizo quererlo todavía más. 🥺💙 #LuchaLibre #luchalibremexicana #Alushe #ParaTi #Inspiracion #Netflix #documental",
+   "textLanguage": "es",
+   "createTime": 1726862400,
+   "createTimeISO": "2024-09-20T20:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "Documental. Kemonito. La última caída.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/9303d8efac605398beefea17af1da2e1/6adbe641/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/ocu2SgHwGzfi3CeKgIeIE21mGLYU7NCovX0TD2/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThpDMFGXq8Zmo&mime_type=audio_mpeg&rc=OTc1aDw7NjVkOmVpZTVmaEBpajVtNG85cmp1dTMzNzU8M0BfMTIxNWMyNjMxNV8xXzAyYSNqMDZvMmRzbGpgLS1kMTZzcw%3D%3D&vvpl=1&l=202610231656109228EB620874FB3DDB66&btag=e00088000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7416791150052117253"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7416791091111791877",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 55,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/o4GjwwA9Ei64cbAgtuzBtBEBdIFyE7AfoAjiDK~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=fjOppvTH6Y8vox4XD3S1Do3X6UI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/3dbefd2424e65461d742c9fa9f4fd61b/6ade34e1/video/tos/useast2a/tos-useast2a-v-0068/ca68d1ebf47348dbad8ee2ccfdb1389a/?a=1988&bti=ODszNWYuMDE6&&bt=268&ft=aEKq_qT0mIoPD12adQ6I3wUQB_AbMeF~O5&mime_type=video_mp4&rc=ajk7aGw5cjd1dTMzNzgzM0Bpajk7aGw5cjd1dTMzNzgzM0BoNDBuMmRrYWpgLS1kLzZzYSNoNDBuMmRrYWpgLS1kLzZzcw%3D%3D&l=202610231656109228EB620874FB3DDB66&btag=e00050000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3dbefd2424e65461d742c9fa9f4fd61b/6ade34e1/video/tos/useast2a/tos-useast2a-v-0068/ca68d1ebf47348dbad8ee2ccfdb1389a/?a=1988&bti=ODszNWYuMDE6&&bt=268&ft=aEKq_qT0mIoPD12adQ6I3wUQB_AbMeF~O5&mime_type=video_mp4&rc=ajk7aGw5cjd1dTMzNzgzM0Bpajk7aGw5cjd1dTMzNzgzM0BoNDBuMmRrYWpgLS1kLzZzYSNoNDBuMmRrYWpgLS1kLzZzcw%3D%3D&l=202610231656109228EB620874FB3DDB66&btag=e00050000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/5541f2d5aed95f13e801b15dc2c4066e/6ade34e1/video/tos/useast2a/tos-useast2a-v-0068/34e19da9050b43d2b177c6f4a7858c06/?a=1988&bti=ODszNWYuMDE6&&bt=268&ft=aEKq_qT0mIoPD12adQ6I3wUQB_AbMeF~O5&mime_type=video_mp4&rc=ajk7aGw5cjd1dTMzNzgzM0Bpajk7aGw5cjd1dTMzNzgzM0BoNDBuMmRrYWpgLS1kLzZzYSNoNDBuMmRrYWpgLS1kLzZzcw%3D%3D&l=202610231656109228EB620874FB3DDB66&btag=e00050000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:whisper_lid",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5541f2d5aed95f13e801b15dc2c4066e/6ade34e1/video/tos/useast2a/tos-useast2a-v-0068/34e19da9050b43d2b177c6f4a7858c06/?a=1988&bti=ODszNWYuMDE6&&bt=268&ft=aEKq_qT0mIoPD12adQ6I3wUQB_AbMeF~O5&mime_type=video_mp4&rc=ajk7aGw5cjd1dTMzNzgzM0Bpajk7aGw5cjd1dTMzNzgzM0BoNDBuMmRrYWpgLS1kLzZzYSNoNDBuMmRrYWpgLS1kLzZzcw%3D%3D&l=202610231656109228EB620874FB3DDB66&btag=e00050000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/o4GjwwA9Ei64cbAgtuzBtBEBdIFyE7AfoAjiDK~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=fjOppvTH6Y8vox4XD3S1Do3X6UI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 544200,
+   "shareCount": 32200,
+   "playCount": 4900000,
+   "collectCount": 46271,
+   "commentCount": 1804,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "kemonito",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "luchalibre",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "luchalibremexicana",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "alushe",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parati",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "inspiracion",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "documental",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7416780688709504261",
+   "text": "Aquí jugando a los filtros con el cast 🗿✨\n#LosFeos #Uglies #UgliesNetflix #Risa #Filtro #Humor #JoeyKing #Peliculas #Netflix #ParaTi",
+   "textLanguage": "es",
+   "createTime": 1726855200,
+   "createTimeISO": "2024-09-20T18:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "Caras divertidas con el cast de Los feos.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/6bf80891703c5130f37ce8f18515376d/6adbe63d/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/ogtfZiTUJMqCtJDf7bIMQdDmF7zFEBMbBQoLs7/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThpDMFGXq8Zmo&mime_type=audio_mpeg&rc=Z2ZkOmVlZTs3aGQ4OWk2N0BpanN1bHc5cm11dTMzNzU8M0BhLTQ2XjU1Xi8xLjA2Yy0wYSNtci5uMmQ0MmpgLS1kMTZzcw%3D%3D&vvpl=1&l=202610231656109228EB620874FB3DDB66&btag=e00088000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7416780747900111622"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7416780688709504261",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 51,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oQEtIABAVrE7AvDmuFDCfJtMF6yC7EAQJfarCU~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=lOjJ%2FKveJJYK5l%2BeQsjxuaeOPiA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/cb3b9f2746675df5232890e6477c0619/6ade34dd/video/tos/useast2a/tos-useast2a-v-0068/148b7229de43486a8422e0d2f512d2a8/?a=1988&bti=ODszNWYuMDE6&&bt=2187&ft=aEKq_qT0mIoPD12adQ6I3wUQB_AbMeF~O5&mime_type=video_mp4&rc=anQ1cGw5cmx0dTMzNzgzM0BpanQ1cGw5cmx0dTMzNzgzM0BkamBkMmRrb2pgLS1kLzZzYSNkamBkMmRrb2pgLS1kLzZzcw%3D%3D&l=202610231656109228EB620874FB3DDB66&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:big_caption",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/cb3b9f2746675df5232890e6477c0619/6ade34dd/video/tos/useast2a/tos-useast2a-v-0068/148b7229de43486a8422e0d2f512d2a8/?a=1988&bti=ODszNWYuMDE6&&bt=2187&ft=aEKq_qT0mIoPD12adQ6I3wUQB_AbMeF~O5&mime_type=video_mp4&rc=anQ1cGw5cmx0dTMzNzgzM0BpanQ1cGw5cmx0dTMzNzgzM0BkamBkMmRrb2pgLS1kLzZzYSNkamBkMmRrb2pgLS1kLzZzcw%3D%3D&l=202610231656109228EB620874FB3DDB66&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oQEtIABAVrE7AvDmuFDCfJtMF6yC7EAQJfarCU~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=lOjJ%2FKveJJYK5l%2BeQsjxuaeOPiA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 3947,
+   "shareCount": 23,
+   "playCount": 162200,
+   "collectCount": 214,
+   "commentCount": 40,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "losfeos",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "uglies",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "ugliesnetflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "risa",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "filtro",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "humor",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "joeyking",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "peliculas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parati",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  }
+ ]
+}

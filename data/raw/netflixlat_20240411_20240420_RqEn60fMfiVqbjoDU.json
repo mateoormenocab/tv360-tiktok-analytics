@@ -1,0 +1,608 @@
+{
+ "account": "netflixlat",
+ "window_start": "2024-04-11",
+ "window_end": "2024-04-20",
+ "run_id": "RqEn60fMfiVqbjoDU",
+ "extracted_at_utc": "2026-10-23T16:53:09.833Z",
+ "actor_input": {
+  "profiles": [
+   "netflixlat"
+  ],
+  "profileScrapeSections": [
+   "videos"
+  ],
+  "profileSorting": "latest",
+  "resultsPerPage": 4,
+  "oldestPostDateUnified": "2024-04-11",
+  "newestPostDate": "2024-04-20",
+  "excludePinnedPosts": true,
+  "shouldDownloadVideos": false,
+  "shouldDownloadCovers": false,
+  "shouldDownloadSlideshowImages": false,
+  "shouldDownloadAvatars": false,
+  "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+  "commentsPerPost": 0,
+  "maxFollowersPerProfile": 0,
+  "maxFollowingPerProfile": 0
+ },
+ "items": [
+  {
+   "id": "7359750113956334854",
+   "text": "Si los efectos especiales de Parasyte te dejaron 👁️👄👁️ mira estas uñas inspiradas en los párasitos de la serie 💅🐙✨ #ParasyteLosGrises #ParasyteTheGrey #SeriesCoreanas #nailart #nails #Netflix #FYP",
+   "textLanguage": "es",
+   "createTime": 1713643200,
+   "createTimeISO": "2024-04-20T20:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "Uñas. Parasyte. Los grises.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/8da51634f498e80479a95058c1515440/6adbe594/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/ogJGIQfYG5keKJKuAIefSWdMMLeiTxKh3JAMpG/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th6KMFGXq8Zmo&mime_type=audio_mpeg&rc=OGdmOjo3MzppNWY7Ozw8NkBpM3Fsbmw5cnVrcjMzNzU8M0BfXy1iYy9jNV4xLmMtMzYvYSMtYF9jMmRzX2VgLS1kMTZzcw%3D%3D&vvpl=1&l=202610231653133DD8C360B82B0E43FD0E&btag=e00090000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7359750342629722885"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7359750113956334854",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 59,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/okAAqTFAQiIcAgWjyZB7UiPVllwiAM6XAiVEa~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=sGQv1v8YWGJepRedY5zhs2k9VMk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/7194c8c2c92d574192a539cdcb7d4370/6ade3435/video/tos/alisg/tos-alisg-pv-0037/e8663e33ae05496eb544407afc93148f/?a=1988&bti=ODszNWYuMDE6&&bt=1256&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=MzY6dXY5cmZrcjMzNzgzM0BpMzY6dXY5cmZrcjMzNzgzM0BxcWpeMmQ0XmVgLS1kLzZzYSNxcWpeMmQ0XmVgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7194c8c2c92d574192a539cdcb7d4370/6ade3435/video/tos/alisg/tos-alisg-pv-0037/e8663e33ae05496eb544407afc93148f/?a=1988&bti=ODszNWYuMDE6&&bt=1256&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=MzY6dXY5cmZrcjMzNzgzM0BpMzY6dXY5cmZrcjMzNzgzM0BxcWpeMmQ0XmVgLS1kLzZzYSNxcWpeMmQ0XmVgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/f111885ae7db695b9906ef482ded1b9d/6ade3435/video/tos/useast2a/tos-useast2a-v-0068/e80b4162442c4200b9fe8221e7a4ea2a/?a=1988&bti=ODszNWYuMDE6&&bt=1256&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=MzY6dXY5cmZrcjMzNzgzM0BpMzY6dXY5cmZrcjMzNzgzM0BxcWpeMmQ0XmVgLS1kLzZzYSNxcWpeMmQ0XmVgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:llm",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f111885ae7db695b9906ef482ded1b9d/6ade3435/video/tos/useast2a/tos-useast2a-v-0068/e80b4162442c4200b9fe8221e7a4ea2a/?a=1988&bti=ODszNWYuMDE6&&bt=1256&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=MzY6dXY5cmZrcjMzNzgzM0BpMzY6dXY5cmZrcjMzNzgzM0BxcWpeMmQ0XmVgLS1kLzZzYSNxcWpeMmQ0XmVgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/okAAqTFAQiIcAgWjyZB7UiPVllwiAM6XAiVEa~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=sGQv1v8YWGJepRedY5zhs2k9VMk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 7229,
+   "shareCount": 69,
+   "playCount": 128600,
+   "collectCount": 387,
+   "commentCount": 120,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "parasytelosgrises",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parasytethegrey",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "seriescoreanas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "nailart",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "nails",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7359749355538042117",
+   "text": "No sé si grité por ellos o porque comenzó a sonar Vampire 🤩🖤 #FabricanteDeLagrimas#OliviaRodrigo #FabbricanteDiLacrime #Cancion #Edit #Rigel #Nica #Netflix #FYP",
+   "textLanguage": "es",
+   "createTime": 1713632400,
+   "createTimeISO": "2024-04-20T17:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "Vampire. Olivia Rodrigo. Fabricante de lágrimas.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/3564467d4659d8a40cf149220bc45824/6adbe589/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/oEqEBfxSKirkMSFVjLzoiAwjIqEYBOErkgn3AV/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th6KMFGXq8Zmo&mime_type=audio_mpeg&rc=ZWZpZTY6ODVlPDs4M2YzNkBpam8zdms5cjxrcjMzNzU8M0AyYy1iYDReNTExNV8yMjUvYSNpNS1lMmRjXmVgLS1kMTZzcw%3D%3D&vvpl=1&l=202610231653133DD8C360B82B0E43FD0E&btag=e00090000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7359749465096112902"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7359749355538042117",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 48,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/okVFPAAimABbLeqjChFEQTDxCIAVPGAIEQfQJx~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=8kC%2FidqUrBS2vm0hkOMfkUc0riA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/6d3f1f93162af7a32a686100b08ecfc9/6ade342a/video/tos/useast2a/tos-useast2a-v-0068/79f64c88c73544cfaa66cfa9321e1e7e/?a=1988&bti=ODszNWYuMDE6&&bt=15735&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=MzRxamw5cmxrcjMzNzgzM0BpMzRxamw5cmxrcjMzNzgzM0BjXmVuMmRjNWVgLS1kLzZzYSNjXmVuMmRjNWVgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:llm",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6d3f1f93162af7a32a686100b08ecfc9/6ade342a/video/tos/useast2a/tos-useast2a-v-0068/79f64c88c73544cfaa66cfa9321e1e7e/?a=1988&bti=ODszNWYuMDE6&&bt=15735&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=MzRxamw5cmxrcjMzNzgzM0BpMzRxamw5cmxrcjMzNzgzM0BjXmVuMmRjNWVgLS1kLzZzYSNjXmVuMmRjNWVgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/okVFPAAimABbLeqjChFEQTDxCIAVPGAIEQfQJx~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=8kC%2FidqUrBS2vm0hkOMfkUc0riA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 431600,
+   "shareCount": 8633,
+   "playCount": 6500000,
+   "collectCount": 52507,
+   "commentCount": 1367,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "fabricantedelagrimas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "oliviarodrigo",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fabbricantedilacrime",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "cancion",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "edit",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "rigel",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "nica",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7359342137760173318",
+   "text": "Mi mente al enterarse que ‘Sweet Tooth 3’ estrena el 6 de junio 🦌🎶 #SweetTooth #Bobby #Pedro #Trend #Humor #Series #Netflix #fyp",
+   "textLanguage": "es",
+   "createTime": 1713480388,
+   "createTimeISO": "2024-04-18T22:46:28.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "Pedro Pedro Pedro Pedro ft. Bobby. Sweet Tooth.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v19.tiktokcdn-us.com/44e21ec33d3e03cb352662e2f97f288c/6adbe562/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/ooEahvACUGYEAwdhSQLiAiP3DEBZ4iALlAnAp/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th6KMFGXq8Zmo&mime_type=audio_mpeg&rc=MzZmbGo5cnd0cjMzNzU8M0BpMzZmbGo5cnd0cjMzNzU8M0BhLW1kMmRrYmRgLS1kMTZzYSNhLW1kMmRrYmRgLS1kMTZzcw%3D%3D&vvpl=1&l=202610231653133DD8C360B82B0E43FD0E&btag=e00078000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7359347373611928325"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7359342137760173318",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 9,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/ogBIkQRCAArOFfCXWLeBoYGIfAhV4IJEXAJfAD~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=ZORkmoFCT6JfYV7ZBmaP6H2MNj4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/ogBIkQRCAArOFfCXWLeBoYGIfAhV4IJEXAJfAD~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=ZORkmoFCT6JfYV7ZBmaP6H2MNj4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 45100,
+   "shareCount": 1571,
+   "playCount": 408800,
+   "collectCount": 4715,
+   "commentCount": 871,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "SweetTooth",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "Bobby",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "Pedro",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "Trend",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "Humor",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "Series",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "Netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7359282618673696006",
+   "text": "Pues yo me quedaría con los dos 🫦 @biondo @alessandro_bedetti @caterinaferioli#FabricanteDeLagrimas #FabbricanteDiLacrime #Crush #AlessandroBedetti #SimoneBaldasseroni #Edit #Netflix #fyp",
+   "textLanguage": "es",
+   "createTime": 1713470400,
+   "createTimeISO": "2024-04-18T20:00:00.000Z",
+   "isAd": true,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "Frases para ligar. Cast Fabricante de lágrimas.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/08528d1d009171dfbf593820f73307f1/6adbe5c1/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/o8ZEVAhCUSEWATlQiricA6ixhFAAr4M0UvPBi/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th6KMFGXq8Zmo&mime_type=audio_mpeg&rc=amU8Z3Q5cm1xcjMzNzU8M0BpamU8Z3Q5cm1xcjMzNzU8M0BpYTEzMmRrL2RgLS1kMTZzYSNpYTEzMmRrL2RgLS1kMTZzcw%3D%3D&vvpl=1&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7359287833692490501"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7359282618673696006",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 104,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oUEhIAgAKb8EArBziiAdv2khgY5BeiAoE5LHB5~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=cEvspHsne8DmRTuLj9b%2B7p4Bbhw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/48d96c2d1857b2be47651c1379f65b62/6ade3462/video/tos/useast2a/tos-useast2a-v-0068/b45378e8cb704971b39c628c0a072f25/?a=1988&bti=ODszNWYuMDE6&&bt=16465&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=M2lzcHM5cm5wcjMzNzgzM0BpM2lzcHM5cm5wcjMzNzgzM0BjNGBjMmRja2RgLS1kLzZzYSNjNGBjMmRja2RgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/48d96c2d1857b2be47651c1379f65b62/6ade3462/video/tos/useast2a/tos-useast2a-v-0068/b45378e8cb704971b39c628c0a072f25/?a=1988&bti=ODszNWYuMDE6&&bt=16465&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=M2lzcHM5cm5wcjMzNzgzM0BpM2lzcHM5cm5wcjMzNzgzM0BjNGBjMmRja2RgLS1kLzZzYSNjNGBjMmRja2RgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000"
+     },
+     {
+      "language": "ita-IT",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/2a1625d6518f1b4c34e7931234bfcb97/6ade3462/video/tos/useast2a/tos-useast2a-v-0068/bb274a284a7c45f39044d18584f641d9/?a=1988&bti=ODszNWYuMDE6&&bt=16465&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=M2lzcHM5cm5wcjMzNzgzM0BpM2lzcHM5cm5wcjMzNzgzM0BjNGBjMmRja2RgLS1kLzZzYSNjNGBjMmRja2RgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:llm",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2a1625d6518f1b4c34e7931234bfcb97/6ade3462/video/tos/useast2a/tos-useast2a-v-0068/bb274a284a7c45f39044d18584f641d9/?a=1988&bti=ODszNWYuMDE6&&bt=16465&ft=aEKq_qT0mIoPD12FTQ6I3wU00qAbMeF~O5&mime_type=video_mp4&rc=M2lzcHM5cm5wcjMzNzgzM0BpM2lzcHM5cm5wcjMzNzgzM0BjNGBjMmRja2RgLS1kLzZzYSNjNGBjMmRja2RgLS1kLzZzcw%3D%3D&l=202610231653133DD8C360B82B0E43FD0E&btag=e00050000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oUEhIAgAKb8EArBziiAdv2khgY5BeiAoE5LHB5~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=cEvspHsne8DmRTuLj9b%2B7p4Bbhw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 501300,
+   "shareCount": 13700,
+   "playCount": 11800000,
+   "collectCount": 49800,
+   "commentCount": 1368,
+   "repostCount": 0,
+   "mentions": [
+    "@biondo",
+    "@alessandro_bedetti",
+    "@caterinaferioli"
+   ],
+   "detailedMentions": [
+    {
+     "id": "6569140736330596357",
+     "name": "biondo",
+     "nickName": "biondo",
+     "profileUrl": "https://www.tiktok.com/@6569140736330596357"
+    },
+    {
+     "id": "6792132508240724998",
+     "name": "alessandro_bedetti",
+     "nickName": "alessandro_bedetti",
+     "profileUrl": "https://www.tiktok.com/@6792132508240724998"
+    },
+    {
+     "id": "6802596428709004294",
+     "name": "caterinaferioli",
+     "nickName": "caterinaferioli",
+     "profileUrl": "https://www.tiktok.com/@6802596428709004294"
+    }
+   ],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "fabricantedelagrimas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fabbricantedilacrime",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "crush",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "alessandrobedetti",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "simonebaldasseroni",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "edit",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  }
+ ]
+}

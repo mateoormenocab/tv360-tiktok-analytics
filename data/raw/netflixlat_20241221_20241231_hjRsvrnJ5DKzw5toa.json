@@ -1,0 +1,530 @@
+{
+ "account": "netflixlat",
+ "window_start": "2024-12-21",
+ "window_end": "2024-12-31",
+ "run_id": "hjRsvrnJ5DKzw5toa",
+ "extracted_at_utc": "2026-10-23T16:58:15.355Z",
+ "actor_input": {
+  "profiles": [
+   "netflixlat"
+  ],
+  "profileScrapeSections": [
+   "videos"
+  ],
+  "profileSorting": "latest",
+  "resultsPerPage": 4,
+  "oldestPostDateUnified": "2024-12-21",
+  "newestPostDate": "2024-12-31",
+  "excludePinnedPosts": true,
+  "shouldDownloadVideos": false,
+  "shouldDownloadCovers": false,
+  "shouldDownloadSlideshowImages": false,
+  "shouldDownloadAvatars": false,
+  "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+  "commentsPerPost": 0,
+  "maxFollowersPerProfile": 0,
+  "maxFollowingPerProfile": 0
+ },
+ "items": [
+  {
+   "id": "7454304358285446406",
+   "text": "Le dimos a Sofía Carson una camarita para que nos muestre la premiere y el detrás de escenas de 'Equipaje de mano' y esto fue lo que pasó ⬆️😮‍💨",
+   "textLanguage": "es",
+   "createTime": 1735592400,
+   "createTimeISO": "2024-12-30T21:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Sofia Carson. Cámara. Equipaje de mano.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v58.tiktokcdn.com/video/tos/useast2a/tos-useast2a-v-27dcd7/ooY36vNCIEijQzzl76CAl0iSBWFUaMOA9MZMJ/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=GcDrcInz7ThpdMFGXq8Zmo&mime_type=audio_mpeg&rc=NTY0ODdlNWc3OjU0ZDllN0BpanRpa205cnBqdzMzNzU8M0BeMDNjMjMxX14xMDViMzNgYSMxaDRlMmRrMW1gLS1kMTZzcw%3D%3D&vvpl=1&l=2026102400581833B1CA2342D69B770DA1&VExpiration=1792861119&VSignature=Ru6A9EwylFS6x7kX9dZ-Sw&btag=e000b8000&sp_exp=hash_v0",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=f5eff01b&x-expires=1792944000&x-signature=tKkYnXWE1MdiWgtjyocNLQphydU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=f5eff01b&x-expires=1792944000&x-signature=tKkYnXWE1MdiWgtjyocNLQphydU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+    "musicId": "7454304384951438086"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7454304358285446406",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 21,
+    "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/okDzAJBcICJchEEYVfVACyeBjFMdwQRaAjAAFn~tplv-tiktokx-origin.image?dr=14575&x-expires=1792944000&x-signature=g5gUFFZnsHcDRM6VXVlUHlAN5UE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16-webapp.tiktok.com/2180873da8ad39d981492860e2fde0e4/6ade3540/video/tos/useast2a/tos-useast2a-v-0068/242fc15ee21a4fd1bf2cc95fce768614/?a=1988&bti=ODszNWYuMDE6&&bt=3634&ft=-ElcomH1PD12N~L9Bn-UxF~59Y6e3wv25IcAp&mime_type=video_mp4&rc=ajZmbW85cm9pdzMzNzgzM0BpajZmbW85cm9pdzMzNzgzM0AtYnNiMmQ0cm1gLS1kLzZzYSMtYnNiMmQ0cm1gLS1kLzZzcw%3D%3D&l=2026102400581833B1CA2342D69B770DA1&btag=e00078000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:big_caption",
+      "tiktokLink": "https://v16-webapp.tiktok.com/2180873da8ad39d981492860e2fde0e4/6ade3540/video/tos/useast2a/tos-useast2a-v-0068/242fc15ee21a4fd1bf2cc95fce768614/?a=1988&bti=ODszNWYuMDE6&&bt=3634&ft=-ElcomH1PD12N~L9Bn-UxF~59Y6e3wv25IcAp&mime_type=video_mp4&rc=ajZmbW85cm9pdzMzNzgzM0BpajZmbW85cm9pdzMzNzgzM0AtYnNiMmQ0cm1gLS1kLzZzYSMtYnNiMmQ0cm1gLS1kLzZzcw%3D%3D&l=2026102400581833B1CA2342D69B770DA1&btag=e00078000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/okDzAJBcICJchEEYVfVACyeBjFMdwQRaAjAAFn~tplv-tiktokx-origin.image?dr=14575&x-expires=1792944000&x-signature=g5gUFFZnsHcDRM6VXVlUHlAN5UE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+   },
+   "diggCount": 24300,
+   "shareCount": 285,
+   "playCount": 1300000,
+   "collectCount": 1428,
+   "commentCount": 5412,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7451298081926073605",
+   "text": "¡Sonrían! 🙂 La segunda temporada de #ElJuegoDelCalamar llega el 26 de diciembre 🦑 #SquidGame #ElJuegoDelCalamar2 #SquidGame2 #SeriesNetflix #KDrama #Corea #Netflix #ParaTi ",
+   "textLanguage": "es",
+   "createTime": 1734890535,
+   "createTimeISO": "2024-12-22T18:02:15.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "El juego del calamar. Temporada 2.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v45.tiktokcdn.com/71882710b7773e58784bacb98ce360d5/6adce3b5/video/tos/useast2a/tos-useast2a-v-27dcd7/0e84a19ea7fa4b5ab827691c5e580495/?a=1180&bti=ODszNWYuMDE6&&bt=127&ft=GcDrcInz7Th2dMFGXq8Zmo&mime_type=video_mp4&rc=M2c0djM6ZnE0ZDMzNzU8M0BpM2c0djM6ZnE0ZDMzNzU8M0BeNXNpcjRnNGdgLS1kMTZzYSNeNXNpcjRnNGdgLS1kMTZzcw%3D%3D&vvpl=1&l=2026102400581833B1CA2342D69B770DA1&btag=e00075000&sp_exp=hash_v0",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=f5eff01b&x-expires=1792944000&x-signature=tKkYnXWE1MdiWgtjyocNLQphydU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=f5eff01b&x-expires=1792944000&x-signature=tKkYnXWE1MdiWgtjyocNLQphydU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+    "musicId": "7108390896336407301"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7451298081926073605",
+   "videoMeta": {
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/5bf3f6c07a61470c871226fefc00e300~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=JVLjFPP0uWeayaaIct2ZiJw4grw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/5bf3f6c07a61470c871226fefc00e300~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=JVLjFPP0uWeayaaIct2ZiJw4grw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+   },
+   "diggCount": 287500,
+   "shareCount": 4644,
+   "playCount": 4600000,
+   "collectCount": 30561,
+   "commentCount": 33100,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "eljuegodelcalamar",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "squidgame",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "eljuegodelcalamar2",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "squidgame2",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "seriesnetflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "kdrama",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "corea",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parati",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": true,
+   "slideshowImageLinks": [
+    {
+     "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/57c42f8208c24e528f651093bbf8e1b0~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=4Gv6llfFgsHu8g5SmWmdYmorpxU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+     "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/57c42f8208c24e528f651093bbf8e1b0~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=4Gv6llfFgsHu8g5SmWmdYmorpxU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+    },
+    {
+     "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/02d26ceafd314289b71c80b0b47074d2~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=GN5tduaOK8VTYfcxokgJ42xHNTQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+     "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/02d26ceafd314289b71c80b0b47074d2~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=GN5tduaOK8VTYfcxokgJ42xHNTQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+    },
+    {
+     "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/d88f2edbc1574dba8f433ad929a2823b~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=seqcid5aqmN3020vAphC151MRTc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+     "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/d88f2edbc1574dba8f433ad929a2823b~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=seqcid5aqmN3020vAphC151MRTc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+    },
+    {
+     "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/227b0b55a2ec400dafbdf84f7c27f5c5~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=huh1Sp5HdzLL6XfFP%2FcjfNibeHA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+     "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/227b0b55a2ec400dafbdf84f7c27f5c5~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=huh1Sp5HdzLL6XfFP%2FcjfNibeHA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+    },
+    {
+     "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/fbfa502c60f641e08c9a53d2379152b7~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=9%2BxRJdUR6NiMj%2BVQeeqoma5ares%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+     "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/fbfa502c60f641e08c9a53d2379152b7~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=9%2BxRJdUR6NiMj%2BVQeeqoma5ares%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+    },
+    {
+     "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/ab708dcd5bd84bd3bfc82e7fbb4fb63e~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=KgvsAkM5iYnW%2FTR8oCPvZP2kAUM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+     "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/ab708dcd5bd84bd3bfc82e7fbb4fb63e~tplv-photomode-image.jpeg?dr=14555&x-expires=1792944000&x-signature=KgvsAkM5iYnW%2FTR8oCPvZP2kAUM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+    }
+   ],
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7453153290163948805",
+   "text": "El Nano siempre tiene los consejos 🥹 #ElNiñero #ElNiñero2 #SeriesMexicanas #IvanAmozurrutia #Consejo #MiPrimerBeso #Humor #ParaTi",
+   "textLanguage": "es",
+   "createTime": 1735480800,
+   "createTimeISO": "2024-12-29T14:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Los consejos de Gabriel. El niñero 2.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v45.tiktokcdn-eu.com/47fe9cb1f8b6dc459cf5f45059a3ccfb/6adce3ed/video/tos/useast2a/tos-useast2a-v-27dcd7/oEP4uBBQ3kPCmiMzVtiPgAoOL61aW8IsE6BxKe/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHTCq4LGZmo0P&mime_type=audio_mpeg&rc=ZjVkOWVlNmg4Omc4aGc7PEBpM2VyNms5cnhodzMzNzU8M0AzYzYzYmBeNmMxYWFfYC5iYSNyL3BqMmQ0amtgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165819F7ECAE3C7ACF69D54685&btag=e00095000&sp_exp=hash_v0",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=51386a66&x-expires=1792944000&x-signature=M75nR5HcNIRXtdirMl93XY7NFNs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=51386a66&x-expires=1792944000&x-signature=M75nR5HcNIRXtdirMl93XY7NFNs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+    "musicId": "7453153341760506629"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7453153290163948805",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 65,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/o8GzqAA8nDBePYsdC3FEQdDTCbAVmdAQIDfhJu~tplv-tiktokx-origin.image?dr=10395&x-expires=1792944000&x-signature=IfR97HUhYlGz7zhNG%2FjuqoacJrk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16-webapp.tiktokcdn-eu.com/b299a195e6cb9357f1b3f1599801b696/6ade356d/video/tos/useast2a/tos-useast2a-v-0068/051f09e9b976477a9306e0f12dec7d05/?a=1988&bti=ODszNWYuMDE6&&bt=1753&ft=ISpIcAj409wUxRwk.PM6~OegB-whPHCfxt~HkNmYQ34ka&mime_type=video_mp4&rc=M3M6PGw5cjdodzMzNzgzM0BpM3M6PGw5cjdodzMzNzgzM0BiMmNeMmRjYmtgLS1kLzZzYSNiMmNeMmRjYmtgLS1kLzZzcw%3D%3D&l=20261023165819F7ECAE3C7ACF69D54685&btag=e00048000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/b299a195e6cb9357f1b3f1599801b696/6ade356d/video/tos/useast2a/tos-useast2a-v-0068/051f09e9b976477a9306e0f12dec7d05/?a=1988&bti=ODszNWYuMDE6&&bt=1753&ft=ISpIcAj409wUxRwk.PM6~OegB-whPHCfxt~HkNmYQ34ka&mime_type=video_mp4&rc=M3M6PGw5cjdodzMzNzgzM0BpM3M6PGw5cjdodzMzNzgzM0BiMmNeMmRjYmtgLS1kLzZzYSNiMmNeMmRjYmtgLS1kLzZzcw%3D%3D&l=20261023165819F7ECAE3C7ACF69D54685&btag=e00048000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16-webapp.tiktokcdn-eu.com/61e2f7887c50432ef719fb7a9d757b74/6ade356d/video/tos/useast2a/tos-useast2a-v-0068/9f9501b319a54e3f8ec98a0e8fa2ed58/?a=1988&bti=ODszNWYuMDE6&&bt=1753&ft=ISpIcAj409wUxRwk.PM6~OegB-whPHCfxt~HkNmYQ34ka&mime_type=video_mp4&rc=M3M6PGw5cjdodzMzNzgzM0BpM3M6PGw5cjdodzMzNzgzM0BiMmNeMmRjYmtgLS1kLzZzYSNiMmNeMmRjYmtgLS1kLzZzcw%3D%3D&l=20261023165819F7ECAE3C7ACF69D54685&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:whisper_lid",
+      "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/61e2f7887c50432ef719fb7a9d757b74/6ade356d/video/tos/useast2a/tos-useast2a-v-0068/9f9501b319a54e3f8ec98a0e8fa2ed58/?a=1988&bti=ODszNWYuMDE6&&bt=1753&ft=ISpIcAj409wUxRwk.PM6~OegB-whPHCfxt~HkNmYQ34ka&mime_type=video_mp4&rc=M3M6PGw5cjdodzMzNzgzM0BpM3M6PGw5cjdodzMzNzgzM0BiMmNeMmRjYmtgLS1kLzZzYSNiMmNeMmRjYmtgLS1kLzZzcw%3D%3D&l=20261023165819F7ECAE3C7ACF69D54685&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/o8GzqAA8nDBePYsdC3FEQdDTCbAVmdAQIDfhJu~tplv-tiktokx-origin.image?dr=10395&x-expires=1792944000&x-signature=IfR97HUhYlGz7zhNG%2FjuqoacJrk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+   },
+   "diggCount": 129000,
+   "shareCount": 547,
+   "playCount": 2100000,
+   "collectCount": 7446,
+   "commentCount": 1598,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "elniñero",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "elniñero2",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "seriesmexicanas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "ivanamozurrutia",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "consejo",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "miprimerbeso",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "humor",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parati",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7452070959743274245",
+   "text": "El Juego del Calamar DISPARA el piedra, papel o tijeras a otro nivel💀 #ElJuegoDelCalamar2 #ElJuegoDelCalamar",
+   "textLanguage": "es",
+   "createTime": 1735322400,
+   "createTimeISO": "2024-12-27T18:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Piedra papel o tijera. El juego del calamar 2.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v45.tiktokcdn-eu.com/c8096be31ec5da7cfe669d62759c4741/6adce3d7/video/tos/useast2a/tos-useast2a-v-27dcd7/oMEJNgMrsBGjI9DGBQffFNCJKMIWxsxYBxanEU/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHTCq4LGZmo0P&mime_type=audio_mpeg&rc=NTRkNDQzOjNlNmg7NTc3aUBpamV0ZnA5cjlrdzMzNzU8M0BgYTY1Y2NjXjMxMDUwNTUxYSNjM2AwMmQ0M2lgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165819F7ECAE3C7ACF69D54685&btag=e0008d000&sp_exp=hash_v0",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=51386a66&x-expires=1792944000&x-signature=M75nR5HcNIRXtdirMl93XY7NFNs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=51386a66&x-expires=1792944000&x-signature=M75nR5HcNIRXtdirMl93XY7NFNs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+    "musicId": "7452071006056794886"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7452070959743274245",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 43,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/oABUAnxCgkKECrFVekQAJJAJpJQfyZgWADaITD~tplv-tiktokx-origin.image?dr=10395&x-expires=1792944000&x-signature=ShMPW7XJJq3MV9KzdfM93hRmD1k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16-webapp.tiktokcdn-eu.com/76ff033782b35baf03cba37bf12ef061/6ade3557/video/tos/useast2a/tos-useast2a-v-0068/58c8f06047164b51b0ee675268292df4/?a=1988&bti=ODszNWYuMDE6&&bt=465&ft=ISpIcAj409wUxRwk.PM6~OegB-whPHCfxt~HkNmYQ34ka&mime_type=video_mp4&rc=M2k8c3k5cjVrdzMzNzgzM0BpM2k8c3k5cjVrdzMzNzgzM0BxLmI0MmRjMGlgLS1kLzZzYSNxLmI0MmRjMGlgLS1kLzZzcw%3D%3D&l=20261023165819F7ECAE3C7ACF69D54685&btag=e00048000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/76ff033782b35baf03cba37bf12ef061/6ade3557/video/tos/useast2a/tos-useast2a-v-0068/58c8f06047164b51b0ee675268292df4/?a=1988&bti=ODszNWYuMDE6&&bt=465&ft=ISpIcAj409wUxRwk.PM6~OegB-whPHCfxt~HkNmYQ34ka&mime_type=video_mp4&rc=M2k8c3k5cjVrdzMzNzgzM0BpM2k8c3k5cjVrdzMzNzgzM0BxLmI0MmRjMGlgLS1kLzZzYSNxLmI0MmRjMGlgLS1kLzZzcw%3D%3D&l=20261023165819F7ECAE3C7ACF69D54685&btag=e00048000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16-webapp.tiktokcdn-eu.com/9f3bfad370719a6a54d7ecec2388a630/6ade3557/video/tos/useast2a/tos-useast2a-v-0068/f0cec22a78d84de5b4174998e34681a7/?a=1988&bti=ODszNWYuMDE6&&bt=465&ft=ISpIcAj409wUxRwk.PM6~OegB-whPHCfxt~HkNmYQ34ka&mime_type=video_mp4&rc=M2k8c3k5cjVrdzMzNzgzM0BpM2k8c3k5cjVrdzMzNzgzM0BxLmI0MmRjMGlgLS1kLzZzYSNxLmI0MmRjMGlgLS1kLzZzcw%3D%3D&l=20261023165819F7ECAE3C7ACF69D54685&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:whisper_lid",
+      "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/9f3bfad370719a6a54d7ecec2388a630/6ade3557/video/tos/useast2a/tos-useast2a-v-0068/f0cec22a78d84de5b4174998e34681a7/?a=1988&bti=ODszNWYuMDE6&&bt=465&ft=ISpIcAj409wUxRwk.PM6~OegB-whPHCfxt~HkNmYQ34ka&mime_type=video_mp4&rc=M2k8c3k5cjVrdzMzNzgzM0BpM2k8c3k5cjVrdzMzNzgzM0BxLmI0MmRjMGlgLS1kLzZzYSNxLmI0MmRjMGlgLS1kLzZzcw%3D%3D&l=20261023165819F7ECAE3C7ACF69D54685&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/oABUAnxCgkKECrFVekQAJJAJpJQfyZgWADaITD~tplv-tiktokx-origin.image?dr=10395&x-expires=1792944000&x-signature=ShMPW7XJJq3MV9KzdfM93hRmD1k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+   },
+   "diggCount": 159100,
+   "shareCount": 3120,
+   "playCount": 2700000,
+   "collectCount": 11808,
+   "commentCount": 1524,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "eljuegodelcalamar2",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "eljuegodelcalamar",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  }
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "account": "netflixlat",
+ "window_start": "2024-07-11",
+ "window_end": "2024-07-20",
+ "run_id": "fpCj5lxlG9o8zCdnF",
+ "extracted_at_utc": "2026-10-23T16:55:01.972Z",
+ "actor_input": {
+  "profiles": [
+   "netflixlat"
+  ],
+  "profileScrapeSections": [
+   "videos"
+  ],
+  "profileSorting": "latest",
+  "resultsPerPage": 4,
+  "oldestPostDateUnified": "2024-07-11",
+  "newestPostDate": "2024-07-20",
+  "excludePinnedPosts": true,
+  "shouldDownloadVideos": false,
+  "shouldDownloadCovers": false,
+  "shouldDownloadSlideshowImages": false,
+  "shouldDownloadAvatars": false,
+  "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+  "commentsPerPost": 0,
+  "maxFollowersPerProfile": 0,
+  "maxFollowingPerProfile": 0
+ },
+ "items": [
+  {
+   "id": "7393424803455192325",
+   "text": "ª mi gato le dio like 😧 #GatitosExplosivos #ExplodingKittens #Gato #Michi #Animacion #Series #Netflix #fyp",
+   "textLanguage": "es",
+   "createTime": 1721426400,
+   "createTimeISO": "2024-07-19T22:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Meme. Cc se enferma mi michi. Gatitos explosivos.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/de9229bcbdec12a012bce7dec1a9a02f/6adbe5da/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/owFkTOlmmCOXB56EEvLr6JuBJxafMsfPUdmQID/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThZ9MFGXq8Zmo&mime_type=audio_mpeg&rc=O2c2aDk7PGQ1ODg7Ozc4Z0BpM3N3PHE5cmhldDMzNzU8M0A0XzQ0X2JjXi0xYjQvXzU2YSNnY2NrMmRrZmFgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165505542ADCFBD393252F4F41&btag=e000b8000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "musicId": "7393425371803978502"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7393424803455192325",
+   "videoMeta": {
+    "height": 1040,
+    "width": 576,
+    "duration": 17,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/o4ECPplBAatCDA4UmZDIqLQ7w7A3A2SiA7tii~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=uWSO2GOmNVbCxFaoz6GBWLO%2F4OA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/o4ECPplBAatCDA4UmZDIqLQ7w7A3A2SiA7tii~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=uWSO2GOmNVbCxFaoz6GBWLO%2F4OA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+   },
+   "diggCount": 5811,
+   "shareCount": 206,
+   "playCount": 479200,
+   "collectCount": 528,
+   "commentCount": 297,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "gatitosexplosivos",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "explodingkittens",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "gato",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "michi",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "animacion",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "series",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7392673376998870277",
+   "text": "Porque los gatitos también golpean primero 😾👊 Aquí un pequeño resumen con gatitos de lo que sucedió en Cobra Kai 5 🥋🐍 #CobraKai #Michis #Gatitos #Resumen #CobraKai5 #Series #Netflix #fyp",
+   "textLanguage": "es",
+   "createTime": 1721240922,
+   "createTimeISO": "2024-07-17T18:28:42.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Resumen. Cobra Kai. Temporada 5.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/7713f04570401738aa46848ed1040789/6adbe60d/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/oMZeQiXAEIkfHyiYFgMJYVYsmmaADEeQCDQf88/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThZ9MFGXq8Zmo&mime_type=audio_mpeg&rc=Mzg1OWlmO2VmODg6NDM1N0BpanN5Znc5cnEzdDMzNzU8M0AtLTMxLjYwXzUxMDNgMmAzYSM1cjVmMmRzbmBgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165505542ADCFBD393252F4F41&btag=e00090000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "musicId": "7392673673104788229"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7392673376998870277",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 67,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oECTEEIIBT1aABDZoifRAFAAEi9WAzgBi7rKZY~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=BC%2FQZKLHjgvVdJ8tSwEveNpfZt4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oECTEEIIBT1aABDZoifRAFAAEi9WAzgBi7rKZY~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=BC%2FQZKLHjgvVdJ8tSwEveNpfZt4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+   },
+   "diggCount": 181200,
+   "shareCount": 9506,
+   "playCount": 1500000,
+   "collectCount": 16185,
+   "commentCount": 1233,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "cobrakai",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "michis",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "gatitos",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "resumen",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "cobrakai5",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "series",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7390908660995624198",
+   "text": "Compartan su lista interminable de series y pelis por ver, y me etiquetan ❤️\n#ListaNetflix #Series #Peliculas #Netflix #SeriesDeNetflix #fyp",
+   "textLanguage": "es",
+   "createTime": 1720994400,
+   "createTimeISO": "2024-07-14T22:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Lista de cosas por ver en Netflix.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/066a87d62f970a08f148720abedcecb7/6adbe5d2/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/o4JE9BEnC5AIbAgmAcJFEkZkIBOfcAjjeQDkUm/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThZ9MFGXq8Zmo&mime_type=audio_mpeg&rc=M2doa3Y5cjR2dDMzNzU8M0BpM2doa3Y5cjR2dDMzNzU8M0BkbW5tMmQ0ZjVgLS1kMTZzYSNkbW5tMmQ0ZjVgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165505542ADCFBD393252F4F41&btag=e00078000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "musicId": "7390909468224817925"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7390908660995624198",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 9,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oQEARzmBrBNAJoKX2VIACiig8vBqGSA9vfZnkE~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=tdhtJy17i0XQyI30IUs8uDTSl7o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oQEARzmBrBNAJoKX2VIACiig8vBqGSA9vfZnkE~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=tdhtJy17i0XQyI30IUs8uDTSl7o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+   },
+   "diggCount": 7138,
+   "shareCount": 128,
+   "playCount": 549500,
+   "collectCount": 843,
+   "commentCount": 584,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "listanetflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "series",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "peliculas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "seriesdenetflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7393430920222543109",
+   "text": "Este documental es solo para aquellos que no temen a las alturas 😨#SkywalkersUnaHistoriaDeAmor ya está disponible 🏙️ @angela_nikolau #Skywalkers #HistoriaReal #Altura #DeportesExtremos #Documental #Rooftop #Skyline #Netflix #fyp",
+   "textLanguage": "es",
+   "createTime": 1721419200,
+   "createTimeISO": "2024-07-19T20:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Documentales. Skywalkers Una historia de amor.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/73479e3558a2c4eaade3b00b282eefdc/6adbe619/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/osNoGhDqIFC6MWBmeQEJOvUBBjrZfJ5am1rqQG/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThZ9MFGXq8Zmo&mime_type=audio_mpeg&rc=Zzs6NWdmZWdnNDw1Njc6OkBpMzZtaGs5cmRldDMzNzU8M0BgYjYtMDNeNS4xNjY2Nl8zYSNjNWtnMmRrcWFgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165505CAFC767D24D41E44278C&btag=e00088000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7393431380909181702"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7393430920222543109",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 80,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/o4519asEAXVrAQqIfCFmAdEDQuJKABxnfrmCL4~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=n02WhKfjSJkq%2BoJTF738SGC5CuY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/351ee09ecf80b5d6eddd5cb44b01adca/6ade34b9/video/tos/useast2a/tos-useast2a-v-0068/79eccc17ef0b42a093060b845c1c7c51/?a=1988&bti=ODszNWYuMDE6&&bt=769&ft=4KLMeMzm8Zmo0QONTa4jV-PNdpWrKsd.&mime_type=video_mp4&rc=M3RraGs5cmlldDMzNzgzM0BpM3RraGs5cmlldDMzNzgzM0BrNWtnMmRrMmFgLS1kLzZzYSNrNWtnMmRrMmFgLS1kLzZzcw%3D%3D&l=20261023165505CAFC767D24D41E44278C&btag=e00050000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/351ee09ecf80b5d6eddd5cb44b01adca/6ade34b9/video/tos/useast2a/tos-useast2a-v-0068/79eccc17ef0b42a093060b845c1c7c51/?a=1988&bti=ODszNWYuMDE6&&bt=769&ft=4KLMeMzm8Zmo0QONTa4jV-PNdpWrKsd.&mime_type=video_mp4&rc=M3RraGs5cmlldDMzNzgzM0BpM3RraGs5cmlldDMzNzgzM0BrNWtnMmRrMmFgLS1kLzZzYSNrNWtnMmRrMmFgLS1kLzZzcw%3D%3D&l=20261023165505CAFC767D24D41E44278C&btag=e00050000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/ff24edd1076d00eed93ec995a565be8c/6ade34b9/video/tos/useast2a/tos-useast2a-v-0068/38544dbfbfaa4bb98d7ebced19c37b6c/?a=1988&bti=ODszNWYuMDE6&&bt=769&ft=4KLMeMzm8Zmo0QONTa4jV-PNdpWrKsd.&mime_type=video_mp4&rc=M3RraGs5cmlldDMzNzgzM0BpM3RraGs5cmlldDMzNzgzM0BrNWtnMmRrMmFgLS1kLzZzYSNrNWtnMmRrMmFgLS1kLzZzcw%3D%3D&l=20261023165505CAFC767D24D41E44278C&btag=e00050000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:whisper_lid",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ff24edd1076d00eed93ec995a565be8c/6ade34b9/video/tos/useast2a/tos-useast2a-v-0068/38544dbfbfaa4bb98d7ebced19c37b6c/?a=1988&bti=ODszNWYuMDE6&&bt=769&ft=4KLMeMzm8Zmo0QONTa4jV-PNdpWrKsd.&mime_type=video_mp4&rc=M3RraGs5cmlldDMzNzgzM0BpM3RraGs5cmlldDMzNzgzM0BrNWtnMmRrMmFgLS1kLzZzYSNrNWtnMmRrMmFgLS1kLzZzcw%3D%3D&l=20261023165505CAFC767D24D41E44278C&btag=e00050000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/o4519asEAXVrAQqIfCFmAdEDQuJKABxnfrmCL4~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=n02WhKfjSJkq%2BoJTF738SGC5CuY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 23500,
+   "shareCount": 1496,
+   "playCount": 596600,
+   "collectCount": 2773,
+   "commentCount": 212,
+   "repostCount": 0,
+   "mentions": [
+    "@angela_nikolau"
+   ],
+   "detailedMentions": [
+    {
+     "id": "6670939281504452613",
+     "name": "angela_nikolau",
+     "nickName": "angela_nikolau",
+     "profileUrl": "https://www.tiktok.com/@6670939281504452613"
+    }
+   ],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "skywalkersunahistoriadeamor",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "skywalkers",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "historiareal",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "altura",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "deportesextremos",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "documental",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "rooftop",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "skyline",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  }
+ ]
+}

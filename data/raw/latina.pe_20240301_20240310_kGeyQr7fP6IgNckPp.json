@@ -1,0 +1,459 @@
+{
+ "account": "latina.pe",
+ "window_start": "2024-03-01",
+ "window_end": "2024-03-10",
+ "run_id": "kGeyQr7fP6IgNckPp",
+ "extracted_at_utc": "2026-10-23T17:11:31.724Z",
+ "actor_input": {
+  "profiles": [
+   "latina.pe"
+  ],
+  "profileScrapeSections": [
+   "videos"
+  ],
+  "profileSorting": "latest",
+  "resultsPerPage": 4,
+  "oldestPostDateUnified": "2024-03-01",
+  "newestPostDate": "2024-03-10",
+  "excludePinnedPosts": true,
+  "shouldDownloadVideos": false,
+  "shouldDownloadCovers": false,
+  "shouldDownloadSlideshowImages": false,
+  "shouldDownloadAvatars": false,
+  "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+  "commentsPerPost": 0,
+  "maxFollowersPerProfile": 0,
+  "maxFollowingPerProfile": 0
+ },
+ "items": [
+  {
+   "id": "7344493576178502918",
+   "text": "😩 Este lunes en “Papá en Apuros”, Julieta descubrirá que Bárbara la está acusando de ladrona y Natalia sabrá si Jorge Arrarte es el papá de su bebé 😲 🤰\n\n📺 Y prepárate para un miércoles de grandes sorpresas en Latina Televisión ✨\n\n➡ Mira #PapáEnApuros de lunes a viernes a las 9:20PM a través de la señal de Latina y Latina.pe ⚓ 📺",
+   "textLanguage": "es",
+   "createTime": 1710023172,
+   "createTimeISO": "2024-03-09T22:26:12.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6790705131475649542",
+    "name": "latina.pe",
+    "profileUrl": "https://www.tiktok.com/@latina.pe",
+    "nickName": "Latina Televisión",
+    "verified": true,
+    "signature": "Latina Televisión 📺💚💛 \nYO SOY 2026\nde LUNES a VIERNES a las 9:20 p.m.🎙️⭐️ y SÁBADOS a las 9:00 p.m.🎶💫",
+    "bioLink": "https://www.latina.pe/",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "downLoadLink": {
+      "android": "",
+      "ios": ""
+     },
+     "category": "Others",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587027740,
+    "hasActiveStory": false,
+    "following": 75,
+    "friends": 57,
+    "fans": 3800000,
+    "heart": 387300000,
+    "video": 17400,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "sonido original",
+    "musicAuthor": "Latina Televisión",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/ff2963e77a31a2f7363c4b61dfe9791b/6adbe9cb/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oA4OlBEmIADfQSCiEJDUBTKsBJFiJ74EdAC8fA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Ths4MFGXq8Zmo&mime_type=audio_mpeg&rc=anI4NG05cjtocTMzNzU8M0BpanI4NG05cjtocTMzNzU8M0AtczZjMmRrMWpgLS1kMTZzYSMtczZjMmRrMWpgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7344493711745600261"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@latina.pe/video/7344493576178502918",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 35,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/a8de81f86c99447a9c092de62790e496_1710023201~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=%2FjYImOl4dn03WsII211DSETGZEM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/b2af033c0dc8ffadec7a7f7425f2c36e/6ade386b/video/tos/alisg/tos-alisg-pv-0037/f458606dc1a24958a6d609dfc320b5dc/?a=1988&bti=ODszNWYuMDE6&&bt=800&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=Mzg0cnk5cnJocTMzNzczM0BpMzg0cnk5cnJocTMzNzczM0AzNi41MmQ0MGpgLS1kMTZzYSMzNi41MmQ0MGpgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b2af033c0dc8ffadec7a7f7425f2c36e/6ade386b/video/tos/alisg/tos-alisg-pv-0037/f458606dc1a24958a6d609dfc320b5dc/?a=1988&bti=ODszNWYuMDE6&&bt=800&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=Mzg0cnk5cnJocTMzNzczM0BpMzg0cnk5cnJocTMzNzczM0AzNi41MmQ0MGpgLS1kMTZzYSMzNi41MmQ0MGpgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/979e90793b3e05e0497be8957c51ce1f/6ade386b/video/tos/useast2a/tos-useast2a-v-0068/7096720166ed4fc29df332d2795e9204/?a=1988&bti=ODszNWYuMDE6&&bt=800&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=Mzg0cnk5cnJocTMzNzczM0BpMzg0cnk5cnJocTMzNzczM0AzNi41MmQ0MGpgLS1kMTZzYSMzNi41MmQ0MGpgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:llm",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/979e90793b3e05e0497be8957c51ce1f/6ade386b/video/tos/useast2a/tos-useast2a-v-0068/7096720166ed4fc29df332d2795e9204/?a=1988&bti=ODszNWYuMDE6&&bt=800&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=Mzg0cnk5cnJocTMzNzczM0BpMzg0cnk5cnJocTMzNzczM0AzNi41MmQ0MGpgLS1kMTZzYSMzNi41MmQ0MGpgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/a8de81f86c99447a9c092de62790e496_1710023201~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=%2FjYImOl4dn03WsII211DSETGZEM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 4946,
+   "shareCount": 9,
+   "playCount": 173100,
+   "collectCount": 182,
+   "commentCount": 16,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "PapáEnApuros",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "latina.pe",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7344471654506024197",
+   "text": "#PapáEnApuros 💔 No dejan en paz a Julieta 😫\n\n➡️ Mira @Papá en Apuros de lunes a viernes a las 9:20 PM a través de la señal de Latina y Latina.pe 🤩",
+   "textLanguage": "es",
+   "createTime": 1710018067,
+   "createTimeISO": "2024-03-09T21:01:07.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6790705131475649542",
+    "name": "latina.pe",
+    "profileUrl": "https://www.tiktok.com/@latina.pe",
+    "nickName": "Latina Televisión",
+    "verified": true,
+    "signature": "Latina Televisión 📺💚💛 \nYO SOY 2026\nde LUNES a VIERNES a las 9:20 p.m.🎙️⭐️ y SÁBADOS a las 9:00 p.m.🎶💫",
+    "bioLink": "https://www.latina.pe/",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "downLoadLink": {
+      "android": "",
+      "ios": ""
+     },
+     "category": "Others",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587027740,
+    "hasActiveStory": false,
+    "following": 75,
+    "friends": 57,
+    "fans": 3800000,
+    "heart": 387300000,
+    "video": 17400,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "sonido original",
+    "musicAuthor": "Latina Televisión",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/8e9f71bb975584cf97273fc1bb3da1f3/6adbe9d8/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oAHB4HDKFAS57nZIAJfMCBBUT2WIIJAfQlMmJE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Ths4MFGXq8Zmo&mime_type=audio_mpeg&rc=MzxmdnU5cmhmcTMzNzU8M0BpMzxmdnU5cmhmcTMzNzU8M0AwLm0xMmRjcGpgLS1kMTZzYSMwLm0xMmRjcGpgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7344471827374803717"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@latina.pe/video/7344471654506024197",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 48,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/4bb1d666295449a7aeb67d74f1091b66_1710018105~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=GWA9lamkBx1p4vW4Drsb4XZVqHc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/febfcbdf2f9cf9a5d34b33416c1007a9/6ade3878/video/tos/useast2a/tos-useast2a-v-0068/26dc1f45598c4e30b44543151a8ee095/?a=1988&bti=ODszNWYuMDE6&&bt=1155&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=M29ycm85cnNmcTMzNzczM0BpM29ycm85cnNmcTMzNzczM0A2cS1eMmRzb2pgLS1kMTZzYSM2cS1eMmRzb2pgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:llm",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/febfcbdf2f9cf9a5d34b33416c1007a9/6ade3878/video/tos/useast2a/tos-useast2a-v-0068/26dc1f45598c4e30b44543151a8ee095/?a=1988&bti=ODszNWYuMDE6&&bt=1155&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=M29ycm85cnNmcTMzNzczM0BpM29ycm85cnNmcTMzNzczM0A2cS1eMmRzb2pgLS1kMTZzYSM2cS1eMmRzb2pgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/4bb1d666295449a7aeb67d74f1091b66_1710018105~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=GWA9lamkBx1p4vW4Drsb4XZVqHc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 7736,
+   "shareCount": 8,
+   "playCount": 194000,
+   "collectCount": 247,
+   "commentCount": 10,
+   "repostCount": 0,
+   "mentions": [
+    "@Papá en Apuros"
+   ],
+   "detailedMentions": [
+    {
+     "id": "7056881189492605958",
+     "name": "eresmibien.oficial",
+     "nickName": "Papá en Apuros",
+     "profileUrl": "https://www.tiktok.com/@7056881189492605958"
+    }
+   ],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "papáenapuros",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "latina.pe",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7344019749686234373",
+   "text": "😳 Hoy en “Papá en Apuros”,  la pesadilla de Julieta continúa y Natalia estará dispuesta a todo por Martín 😩 🔥\n\n➡ Mira #PapáEnApuros de lunes a viernes a las 9:20PM a través de la señal de Latina y Latina.pe ⚓ 📺",
+   "textLanguage": "es",
+   "createTime": 1709912848,
+   "createTimeISO": "2024-03-08T15:47:28.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6790705131475649542",
+    "name": "latina.pe",
+    "profileUrl": "https://www.tiktok.com/@latina.pe",
+    "nickName": "Latina Televisión",
+    "verified": true,
+    "signature": "Latina Televisión 📺💚💛 \nYO SOY 2026\nde LUNES a VIERNES a las 9:20 p.m.🎙️⭐️ y SÁBADOS a las 9:00 p.m.🎶💫",
+    "bioLink": "https://www.latina.pe/",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "downLoadLink": {
+      "android": "",
+      "ios": ""
+     },
+     "category": "Others",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587027740,
+    "hasActiveStory": false,
+    "following": 75,
+    "friends": 57,
+    "fans": 3800000,
+    "heart": 387300000,
+    "video": 17400,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "sonido original",
+    "musicAuthor": "Latina Televisión",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/daf12c5096fbac43642c7b7b69622f5c/6adbe9ca/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oAGBAIhAaIZ1JLuofSmeHTyoelA0CTgmWLImEC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Ths4MFGXq8Zmo&mime_type=audio_mpeg&rc=M3ltcnI5cmttcTMzNzU8M0BpM3ltcnI5cmttcTMzNzU8M0BxZi9gMmQ0M2lgLS1kMTZzYSNxZi9gMmQ0M2lgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7344019966208887558"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@latina.pe/video/7344019749686234373",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 34,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/46f022142d9e4c7cba7611b29fca8114_1709915484~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=zDUlrqxDYHcklsBwyK4vcVZ%2FCZo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/6f63d0753264c6dffe32adcc4ad58af2/6ade386a/video/tos/useast2a/tos-useast2a-v-0068/3ef431450fca41e5bad87b8f0af009b2/?a=1988&bti=ODszNWYuMDE6&&bt=689&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=M3Brd285cm9tcTMzNzczM0BpM3Brd285cm9tcTMzNzczM0BrNWdkMmRzMmlgLS1kMTZzYSNrNWdkMmRzMmlgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:llm",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6f63d0753264c6dffe32adcc4ad58af2/6ade386a/video/tos/useast2a/tos-useast2a-v-0068/3ef431450fca41e5bad87b8f0af009b2/?a=1988&bti=ODszNWYuMDE6&&bt=689&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=M3Brd285cm9tcTMzNzczM0BpM3Brd285cm9tcTMzNzczM0BrNWdkMmRzMmlgLS1kMTZzYSNrNWdkMmRzMmlgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000"
+     },
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/eb8226aa92b1e545801de2726355cf11/6ade386a/video/tos/alisg/tos-alisg-pv-0037/2d4e00ef84a348a6af93e176a2598f0b/?a=1988&bti=ODszNWYuMDE6&&bt=689&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=M3Brd285cm9tcTMzNzczM0BpM3Brd285cm9tcTMzNzczM0BrNWdkMmRzMmlgLS1kMTZzYSNrNWdkMmRzMmlgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/eb8226aa92b1e545801de2726355cf11/6ade386a/video/tos/alisg/tos-alisg-pv-0037/2d4e00ef84a348a6af93e176a2598f0b/?a=1988&bti=ODszNWYuMDE6&&bt=689&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=M3Brd285cm9tcTMzNzczM0BpM3Brd285cm9tcTMzNzczM0BrNWdkMmRzMmlgLS1kMTZzYSNrNWdkMmRzMmlgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/46f022142d9e4c7cba7611b29fca8114_1709915484~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=zDUlrqxDYHcklsBwyK4vcVZ%2FCZo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 3992,
+   "shareCount": 11,
+   "playCount": 124700,
+   "collectCount": 123,
+   "commentCount": 5,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "papáenapuros",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "latina.pe",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7344010598654512390",
+   "text": "😳 Murat traicionó a Damla 🔥\n\n➡️ No te pierdas #LaInquilina de lunes a viernes después de \"Papá en Apuros\" por Latina o Latina Play 🤩",
+   "textLanguage": "es",
+   "createTime": 1709910718,
+   "createTimeISO": "2024-03-08T15:11:58.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6790705131475649542",
+    "name": "latina.pe",
+    "profileUrl": "https://www.tiktok.com/@latina.pe",
+    "nickName": "Latina Televisión",
+    "verified": true,
+    "signature": "Latina Televisión 📺💚💛 \nYO SOY 2026\nde LUNES a VIERNES a las 9:20 p.m.🎙️⭐️ y SÁBADOS a las 9:00 p.m.🎶💫",
+    "bioLink": "https://www.latina.pe/",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "downLoadLink": {
+      "android": "",
+      "ios": ""
+     },
+     "category": "Others",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587027740,
+    "hasActiveStory": false,
+    "following": 75,
+    "friends": 57,
+    "fans": 3800000,
+    "heart": 387300000,
+    "video": 17400,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "sonido original",
+    "musicAuthor": "Latina Televisión",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/e51e2f0fbdfcdfce8d2db6e7b1d244c8/6adbe9dd/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oQOWDAg1eEIPAWHeAGTLRYCMVICSLoACflAIMi/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Ths4MFGXq8Zmo&mime_type=audio_mpeg&rc=MzN2dHI5cmpscTMzNzU8M0BpMzN2dHI5cmpscTMzNzU8M0AwLzFrMmRjaWlgLS1kMTZzYSMwLzFrMmRjaWlgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/635647f8b62ebdeb58049b9b9a10076c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=06e9705b&x-expires=1792947600&x-signature=97XgAoSqnTVqK%2FvUT4ojliQwJLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7344010614733474566"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@latina.pe/video/7344010598654512390",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 53,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/2b002074c74b43fea29a47ac9430d20c_1709910720~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=ppb5mZWMuf6B8AeWO%2Bpte%2F6QzMk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/a172d082752d2072189d82d06f3007e7/6ade387d/video/tos/alisg/tos-alisg-pv-0037/cf22bd6c6c1641f494e6eb7fc20e2371/?a=1988&bti=ODszNWYuMDE6&&bt=1034&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=ajNtdnk5cmdscTMzNzczM0BpajNtdnk5cmdscTMzNzczM0AxZWVxMmRzaWlgLS1kMTZzYSMxZWVxMmRzaWlgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a172d082752d2072189d82d06f3007e7/6ade387d/video/tos/alisg/tos-alisg-pv-0037/cf22bd6c6c1641f494e6eb7fc20e2371/?a=1988&bti=ODszNWYuMDE6&&bt=1034&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=ajNtdnk5cmdscTMzNzczM0BpajNtdnk5cmdscTMzNzczM0AxZWVxMmRzaWlgLS1kMTZzYSMxZWVxMmRzaWlgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/84913a6cf329200e19781c29935ddc2d/6ade387d/video/tos/useast2a/tos-useast2a-v-0068/10221f208d8845488a37a110813a4575/?a=1988&bti=ODszNWYuMDE6&&bt=1034&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=ajNtdnk5cmdscTMzNzczM0BpajNtdnk5cmdscTMzNzczM0AxZWVxMmRzaWlgLS1kMTZzYSMxZWVxMmRzaWlgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:llm",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/84913a6cf329200e19781c29935ddc2d/6ade387d/video/tos/useast2a/tos-useast2a-v-0068/10221f208d8845488a37a110813a4575/?a=1988&bti=ODszNWYuMDE6&&bt=1034&ft=aEKq_qT0mIoPD12GMQ6I3wUH6_AbMeF~O5&mime_type=video_mp4&rc=ajNtdnk5cmdscTMzNzczM0BpajNtdnk5cmdscTMzNzczM0AxZWVxMmRzaWlgLS1kMTZzYSMxZWVxMmRzaWlgLS1kMTZzcw%3D%3D&l=20261023171136BA52E5145D04FA4CAB27&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/2b002074c74b43fea29a47ac9430d20c_1709910720~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=ppb5mZWMuf6B8AeWO%2Bpte%2F6QzMk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 412,
+   "shareCount": 4,
+   "playCount": 38100,
+   "collectCount": 17,
+   "commentCount": 9,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "lainquilina",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "latina.pe",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  }
+ ]
+}

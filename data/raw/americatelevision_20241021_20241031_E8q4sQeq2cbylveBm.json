@@ -1,0 +1,442 @@
+{
+ "account": "americatelevision",
+ "window_start": "2024-10-21",
+ "window_end": "2024-10-31",
+ "run_id": "E8q4sQeq2cbylveBm",
+ "extracted_at_utc": "2026-10-23T17:08:29.523Z",
+ "actor_input": {
+  "profiles": [
+   "americatelevision"
+  ],
+  "profileScrapeSections": [
+   "videos"
+  ],
+  "profileSorting": "latest",
+  "resultsPerPage": 4,
+  "oldestPostDateUnified": "2024-10-21",
+  "newestPostDate": "2024-10-31",
+  "excludePinnedPosts": true,
+  "shouldDownloadVideos": false,
+  "shouldDownloadCovers": false,
+  "shouldDownloadSlideshowImages": false,
+  "shouldDownloadAvatars": false,
+  "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+  "commentsPerPost": 0,
+  "maxFollowersPerProfile": 0,
+  "maxFollowingPerProfile": 0
+ },
+ "items": [
+  {
+   "id": "7431978736238529798",
+   "text": "#Espectáculos ¿Pía Copello es celosa con su hijo Samuel?😯",
+   "textLanguage": "es",
+   "createTime": 1730392398,
+   "createTimeISO": "2024-10-31T16:33:18.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6653441505007271941",
+    "name": "americatelevision",
+    "profileUrl": "https://www.tiktok.com/@americatelevision",
+    "nickName": "América Televisión",
+    "verified": true,
+    "signature": "¡Juntémonos más con un TikTok! 🤪🎶",
+    "bioLink": null,
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1549381855,
+    "hasActiveStory": false,
+    "following": 204,
+    "friends": 84,
+    "fans": 3700000,
+    "heart": 115900000,
+    "video": 15200,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "sonido original",
+    "musicAuthor": "América Televisión",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/c20206ee02e926a9b01627eb475ea528/6adbe920/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oAUuOw1FlyAiPwsAxCALPjAKBZEREFUQVAjiS/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th-MMFGXq8Zmo&mime_type=audio_mpeg&rc=amh5bGo5cm51djMzNzU8M0Bpamh5bGo5cm51djMzNzU8M0AvLmU1MmQ0L2VgLS1kMTZzYSMvLmU1MmQ0L2VgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "musicId": "7431978749068987142"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@americatelevision/video/7431978736238529798",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 47,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/o8JBy8AgiY1AIUiQn40AKs7f5CzRBfEIjEB8Z8~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=66XpL4FqOqTKIlbYx9k2NPlApyA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/c01fdb64368d7848ded1574d4deba9e0/6ade37c0/video/tos/useast2a/tos-useast2a-v-0068/1e5e6296708245e6864e868adcdb0e5c/?a=1988&bti=ODszNWYuMDE6&&bt=2868&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M25lcG05cml1djMzNzczM0BpM25lcG05cml1djMzNzczM0BtbTZwMmRzLmVgLS1kMTZzYSNtbTZwMmRzLmVgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c01fdb64368d7848ded1574d4deba9e0/6ade37c0/video/tos/useast2a/tos-useast2a-v-0068/1e5e6296708245e6864e868adcdb0e5c/?a=1988&bti=ODszNWYuMDE6&&bt=2868&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M25lcG05cml1djMzNzczM0BpM25lcG05cml1djMzNzczM0BtbTZwMmRzLmVgLS1kMTZzYSNtbTZwMmRzLmVgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/683c0658371dda7ad9764889fade2f99/6ade37c0/video/tos/useast2a/tos-useast2a-v-0068/c8d1be92aa1c4939a805f5fd145dbafe/?a=1988&bti=ODszNWYuMDE6&&bt=2868&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M25lcG05cml1djMzNzczM0BpM25lcG05cml1djMzNzczM0BtbTZwMmRzLmVgLS1kMTZzYSNtbTZwMmRzLmVgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:whisper_lid",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/683c0658371dda7ad9764889fade2f99/6ade37c0/video/tos/useast2a/tos-useast2a-v-0068/c8d1be92aa1c4939a805f5fd145dbafe/?a=1988&bti=ODszNWYuMDE6&&bt=2868&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M25lcG05cml1djMzNzczM0BpM25lcG05cml1djMzNzczM0BtbTZwMmRzLmVgLS1kMTZzYSNtbTZwMmRzLmVgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/o8JBy8AgiY1AIUiQn40AKs7f5CzRBfEIjEB8Z8~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=66XpL4FqOqTKIlbYx9k2NPlApyA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+   },
+   "diggCount": 79400,
+   "shareCount": 247,
+   "playCount": 1600000,
+   "collectCount": 3023,
+   "commentCount": 117,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "espectáculos",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "americatelevision",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7431622482051730693",
+   "text": "#MásEspectáculos Jazmín Pinedo dice que hubiera hecho en otra vida.🥰 🤣 ",
+   "textLanguage": "es",
+   "createTime": 1730309454,
+   "createTimeISO": "2024-10-30T17:30:54.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6653441505007271941",
+    "name": "americatelevision",
+    "profileUrl": "https://www.tiktok.com/@americatelevision",
+    "nickName": "América Televisión",
+    "verified": true,
+    "signature": "¡Juntémonos más con un TikTok! 🤪🎶",
+    "bioLink": null,
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1549381855,
+    "hasActiveStory": false,
+    "following": 204,
+    "friends": 84,
+    "fans": 3700000,
+    "heart": 115900000,
+    "video": 15200,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "sonido original",
+    "musicAuthor": "América Televisión",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/8381b090612a8897dceaaaca69284d9d/6adbe90b/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oEAB1VDJFAhSIbiVAJ6oCBNUf7uEEJAfQnmWAE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th-MMFGXq8Zmo&mime_type=audio_mpeg&rc=MzRyb3c5cm45djMzNzU8M0BpMzRyb3c5cm45djMzNzU8M0Bob2lzMmRrbmVgLS1kMTZzYSNob2lzMmRrbmVgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023170833668D45DE92C6CF2AE706&btag=e00078000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "musicId": "7431622497465797382"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@americatelevision/video/7431622482051730693",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 26,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oIfRIE17khHA8Imif8BTIt7bQDFVBnAmIXDJNE~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=45DdI7qcbVDB88QHDZxbsopjyWM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/eca969f4bfd3ff811848f8de36fee600/6ade37ab/video/tos/useast2a/tos-useast2a-v-0068/83b2f0ec3cfe47a09c8d4c937de574ba/?a=1988&bti=ODszNWYuMDE6&&bt=789&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M3lwdmo5cms5djMzNzczM0BpM3lwdmo5cms5djMzNzczM0Bma29yMmRzbmVgLS1kMTZzYSNma29yMmRzbmVgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00078000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/eca969f4bfd3ff811848f8de36fee600/6ade37ab/video/tos/useast2a/tos-useast2a-v-0068/83b2f0ec3cfe47a09c8d4c937de574ba/?a=1988&bti=ODszNWYuMDE6&&bt=789&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M3lwdmo5cms5djMzNzczM0BpM3lwdmo5cms5djMzNzczM0Bma29yMmRzbmVgLS1kMTZzYSNma29yMmRzbmVgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00078000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/2581d57c135d6c1e3d2164bbcb855809/6ade37ab/video/tos/useast2a/tos-useast2a-v-0068/f5a46636c5104fdbb1be24ac254e2b78/?a=1988&bti=ODszNWYuMDE6&&bt=789&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M3lwdmo5cms5djMzNzczM0BpM3lwdmo5cms5djMzNzczM0Bma29yMmRzbmVgLS1kMTZzYSNma29yMmRzbmVgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00078000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:whisper_lid",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2581d57c135d6c1e3d2164bbcb855809/6ade37ab/video/tos/useast2a/tos-useast2a-v-0068/f5a46636c5104fdbb1be24ac254e2b78/?a=1988&bti=ODszNWYuMDE6&&bt=789&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M3lwdmo5cms5djMzNzczM0BpM3lwdmo5cms5djMzNzczM0Bma29yMmRzbmVgLS1kMTZzYSNma29yMmRzbmVgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00078000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oIfRIE17khHA8Imif8BTIt7bQDFVBnAmIXDJNE~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=45DdI7qcbVDB88QHDZxbsopjyWM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+   },
+   "diggCount": 18100,
+   "shareCount": 161,
+   "playCount": 531800,
+   "collectCount": 667,
+   "commentCount": 70,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "másespectáculos",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "americatelevision",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7431607945999273221",
+   "text": "#Espectáculos Rebeca Escribens sorprendió a Linda Caba con un súper baile.🤣",
+   "textLanguage": "es",
+   "createTime": 1730306072,
+   "createTimeISO": "2024-10-30T16:34:32.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6653441505007271941",
+    "name": "americatelevision",
+    "profileUrl": "https://www.tiktok.com/@americatelevision",
+    "nickName": "América Televisión",
+    "verified": true,
+    "signature": "¡Juntémonos más con un TikTok! 🤪🎶",
+    "bioLink": null,
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1549381855,
+    "hasActiveStory": false,
+    "following": 204,
+    "friends": 84,
+    "fans": 3700000,
+    "heart": 115900000,
+    "video": 15200,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "sonido original",
+    "musicAuthor": "América Televisión",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/117221d660e7db64d0110216dab635fb/6adbe913/video/tos/useast2a/tos-useast2a-v-27dcd7/ookQaEy5PAHAAAiYiGxE9i5JUClZBSg5BmzDA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th-MMFGXq8Zmo&mime_type=audio_mpeg&rc=anRyeHM5cjo5djMzNzU8M0BpanRyeHM5cjo5djMzNzU8M0AuYGByMmQ0LWVgLS1kMTZzYSMuYGByMmQ0LWVgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "musicId": "7431607980714461958"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@americatelevision/video/7431607945999273221",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 34,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oogPJcdRfEXvfAGomLgAyLIFfgG5XiMHVewPHk~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=rXCccc44JFlcte5vaT2TcaMCDXI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/c2ab2057ce9200421292810067dd5494/6ade37b3/video/tos/useast2a/tos-useast2a-v-0068/df6c8c6ba9a649dda3d6b88604097cd2/?a=1988&bti=ODszNWYuMDE6&&bt=3018&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M29lcHM5cnM4djMzNzczM0BpM29lcHM5cnM4djMzNzczM0ByYmRmMmRzc2VgLS1kMTZzYSNyYmRmMmRzc2VgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c2ab2057ce9200421292810067dd5494/6ade37b3/video/tos/useast2a/tos-useast2a-v-0068/df6c8c6ba9a649dda3d6b88604097cd2/?a=1988&bti=ODszNWYuMDE6&&bt=3018&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M29lcHM5cnM4djMzNzczM0BpM29lcHM5cnM4djMzNzczM0ByYmRmMmRzc2VgLS1kMTZzYSNyYmRmMmRzc2VgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/946501033972934de1d1972d1eb1d912/6ade37b3/video/tos/useast2a/tos-useast2a-v-0068/9a37fe0ea34f47a99882c0240fd8ec1e/?a=1988&bti=ODszNWYuMDE6&&bt=3018&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M29lcHM5cnM4djMzNzczM0BpM29lcHM5cnM4djMzNzczM0ByYmRmMmRzc2VgLS1kMTZzYSNyYmRmMmRzc2VgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:whisper_lid",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/946501033972934de1d1972d1eb1d912/6ade37b3/video/tos/useast2a/tos-useast2a-v-0068/9a37fe0ea34f47a99882c0240fd8ec1e/?a=1988&bti=ODszNWYuMDE6&&bt=3018&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=M29lcHM5cnM4djMzNzczM0BpM29lcHM5cnM4djMzNzczM0ByYmRmMmRzc2VgLS1kMTZzYSNyYmRmMmRzc2VgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oogPJcdRfEXvfAGomLgAyLIFfgG5XiMHVewPHk~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=rXCccc44JFlcte5vaT2TcaMCDXI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+   },
+   "diggCount": 1249,
+   "shareCount": 12,
+   "playCount": 39400,
+   "collectCount": 40,
+   "commentCount": 18,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "espectáculos",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "americatelevision",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7430879554639613190",
+   "text": "#MásEspectáculos Rosángela Espinoza debuta como animadora infantil. 😱",
+   "textLanguage": "es",
+   "createTime": 1730136482,
+   "createTimeISO": "2024-10-28T17:28:02.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6653441505007271941",
+    "name": "americatelevision",
+    "profileUrl": "https://www.tiktok.com/@americatelevision",
+    "nickName": "América Televisión",
+    "verified": true,
+    "signature": "¡Juntémonos más con un TikTok! 🤪🎶",
+    "bioLink": null,
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1549381855,
+    "hasActiveStory": false,
+    "following": 204,
+    "friends": 84,
+    "fans": 3700000,
+    "heart": 115900000,
+    "video": 15200,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "sonido original",
+    "musicAuthor": "América Televisión",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/a7b7b39a14104fbbb33105d3b621f03e/6adbe91d/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/o4AEEygaIY9UJZHBzfWDfBuJmlCFAA8QAA0nIy/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th-MMFGXq8Zmo&mime_type=audio_mpeg&rc=anM8OXg5cjx2djMzNzU8M0BpanM8OXg5cjx2djMzNzU8M0BvLTVqMmRjZ2NgLS1kMTZzYSNvLTVqMmRjZ2NgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317796283573108741~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6172d8ce&x-expires=1792947600&x-signature=5QKm8H%2F6nRPAhld2x8R2E4lF94s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "musicId": "7430879597811108614"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@americatelevision/video/7430879554639613190",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 44,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/ocUyaCwcnABACHLfBrFEQmDYEHARcKbQIlfHJ8~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=CupcmydvoOYSAmb8be5bxlCghFw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/4b6903ec4459fa5f0db123352e462828/6ade37bd/video/tos/useast2a/tos-useast2a-v-0068/159f8df90e4e4603b8e4a517e0d8b481/?a=1988&bti=ODszNWYuMDE6&&bt=3659&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=MzZwZG85cjl2djMzNzczM0BpMzZwZG85cjl2djMzNzczM0BrNGRtMmQ0Z2NgLS1kMTZzYSNrNGRtMmQ0Z2NgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000",
+      "source": "MT",
+      "sourceUnabbreviated": "machine translation",
+      "version": "4",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4b6903ec4459fa5f0db123352e462828/6ade37bd/video/tos/useast2a/tos-useast2a-v-0068/159f8df90e4e4603b8e4a517e0d8b481/?a=1988&bti=ODszNWYuMDE6&&bt=3659&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=MzZwZG85cjl2djMzNzczM0BpMzZwZG85cjl2djMzNzczM0BrNGRtMmQ0Z2NgLS1kMTZzYSNrNGRtMmQ0Z2NgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000"
+     },
+     {
+      "language": "spa-ES",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/aef6f1b5257e4c8070dd863bbaa94e80/6ade37bd/video/tos/useast2a/tos-useast2a-v-0068/05dc645cd5eb4cc9959a0cf80f86f36e/?a=1988&bti=ODszNWYuMDE6&&bt=3659&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=MzZwZG85cjl2djMzNzczM0BpMzZwZG85cjl2djMzNzczM0BrNGRtMmQ0Z2NgLS1kMTZzYSNrNGRtMmQ0Z2NgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:whisper_lid",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/aef6f1b5257e4c8070dd863bbaa94e80/6ade37bd/video/tos/useast2a/tos-useast2a-v-0068/05dc645cd5eb4cc9959a0cf80f86f36e/?a=1988&bti=ODszNWYuMDE6&&bt=3659&ft=aEKq_qT0mIoPD12mQQ6I3wUSrBAbMeF~O5&mime_type=video_mp4&rc=MzZwZG85cjl2djMzNzczM0BpMzZwZG85cjl2djMzNzczM0BrNGRtMmQ0Z2NgLS1kMTZzYSNrNGRtMmQ0Z2NgLS1kMTZzcw%3D%3D&l=20261023170833668D45DE92C6CF2AE706&btag=e00048000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/ocUyaCwcnABACHLfBrFEQmDYEHARcKbQIlfHJ8~tplv-tiktokx-origin.image?dr=9636&x-expires=1792947600&x-signature=CupcmydvoOYSAmb8be5bxlCghFw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+   },
+   "diggCount": 6219,
+   "shareCount": 32,
+   "playCount": 227200,
+   "collectCount": 194,
+   "commentCount": 79,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "másespectáculos",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "americatelevision",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  }
+ ]
+}

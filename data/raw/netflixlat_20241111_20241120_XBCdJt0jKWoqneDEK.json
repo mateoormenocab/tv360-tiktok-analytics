@@ -1,0 +1,591 @@
+{
+ "account": "netflixlat",
+ "window_start": "2024-11-11",
+ "window_end": "2024-11-20",
+ "run_id": "XBCdJt0jKWoqneDEK",
+ "extracted_at_utc": "2026-10-23T16:57:23.191Z",
+ "actor_input": {
+  "profiles": [
+   "netflixlat"
+  ],
+  "profileScrapeSections": [
+   "videos"
+  ],
+  "profileSorting": "latest",
+  "resultsPerPage": 4,
+  "oldestPostDateUnified": "2024-11-11",
+  "newestPostDate": "2024-11-20",
+  "excludePinnedPosts": true,
+  "shouldDownloadVideos": false,
+  "shouldDownloadCovers": false,
+  "shouldDownloadSlideshowImages": false,
+  "shouldDownloadAvatars": false,
+  "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+  "commentsPerPost": 0,
+  "maxFollowersPerProfile": 0,
+  "maxFollowingPerProfile": 0
+ },
+ "items": [
+  {
+   "id": "7439013610879257911",
+   "text": "La familia está de nuevo junta 🩷🫂🥹💙\n#Arcane #Warwick #Jinx #Vi #LeagueOfLegends #ArcaneLeagueOfLegends #Riot #Animacion #Series #Netflix #fyp",
+   "textLanguage": "es",
+   "createTime": 1732032000,
+   "createTimeISO": "2024-11-19T16:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "original sound - Netflix Latinoamérica",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/a26d7859dcc31c9168f92efcf886f6b6/6adbe682/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/oAI5mVCecQkuQnF9XEeFDheEYhDUU2J4BAfcwE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThwYMFGXq8Zmo&mime_type=audio_mpeg&rc=N2VmNjQ7MzNnMzY2NTY0Z0Bpajc2M3g5cjNkdjMzNzU8M0BiY2I2YzM1XzIxMGA1Ll5hYSMtbGZpMmRjc3JgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165728383250070745DC2BC652&btag=e00088000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "musicId": "7439013643473537847"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7439013610879257911",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 42,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oMAYAPWXBgAziAdBf8iqlmEvnBEIxyMo7wKDVA~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=nOWes3J3uQeOsuwu1wnadlttcUk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oMAYAPWXBgAziAdBf8iqlmEvnBEIxyMo7wKDVA~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=nOWes3J3uQeOsuwu1wnadlttcUk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+   },
+   "diggCount": 89100,
+   "shareCount": 2222,
+   "playCount": 487300,
+   "collectCount": 10003,
+   "commentCount": 469,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "arcane",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "warwick",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "jinx",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "vi",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "leagueoflegends",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "arcaneleagueoflegends",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "riot",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "animacion",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "series",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7437938771590384952",
+   "text": "No estoy listo 😭💔 #StrangerThings #Once #UpsideDown #StrangerThings5 #ST5 #Eleven #Vecna #MillieBobbyBrown #SadieSink #Hawkins #Series #Netflix #ParaTi ",
+   "textLanguage": "es",
+   "createTime": 1731780078,
+   "createTimeISO": "2024-11-16T18:01:18.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "lost_memories.wav",
+    "musicAuthor": "pandora. & Catalyz",
+    "musicOriginal": false,
+    "musicAlbum": "lost_memories.wav",
+    "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oEInzz5WJAaVDwss8iMBSiiAZTBsFWFG0fguOo",
+    "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIEArUbvtAAixGAWatE0UBpBLUiEPbAYXBuYF~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIEArUbvtAAixGAWatE0UBpBLUiEPbAYXBuYF~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "musicId": "7400343108032415745"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7437938771590384952",
+   "videoMeta": {
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-i-photomode-us/9b31fdf1173142dda3dc854432ccdc2a~tplv-photomode-image.jpeg?dr=9616&x-expires=1792944000&x-signature=QO9h1l4nLQ%2F%2B1vdd5hw2Bjn6xpM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-i-photomode-us/9b31fdf1173142dda3dc854432ccdc2a~tplv-photomode-image.jpeg?dr=9616&x-expires=1792944000&x-signature=QO9h1l4nLQ%2F%2B1vdd5hw2Bjn6xpM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+   },
+   "diggCount": 164400,
+   "shareCount": 7132,
+   "playCount": 860300,
+   "collectCount": 12816,
+   "commentCount": 1132,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "strangerthings",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "once",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "upsidedown",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "strangerthings5",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "st5",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "eleven",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "vecna",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "milliebobbybrown",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "sadiesink",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "hawkins",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "series",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parati",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": true,
+   "slideshowImageLinks": [
+    {
+     "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-i-photomode-us/44fb0a477cd94bc3bc7bdfc54233e5cd~tplv-photomode-image.jpeg?dr=9616&x-expires=1792944000&x-signature=cZ8%2BSZovG2JhvVOSB27Dr7SaRX0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+     "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-i-photomode-us/44fb0a477cd94bc3bc7bdfc54233e5cd~tplv-photomode-image.jpeg?dr=9616&x-expires=1792944000&x-signature=cZ8%2BSZovG2JhvVOSB27Dr7SaRX0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+    },
+    {
+     "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-i-photomode-us/ccd1317057a74a31b6b064ff876564ac~tplv-photomode-image.jpeg?dr=9616&x-expires=1792944000&x-signature=NS2gw6P14W1ZkjPgRE%2B9rB8v7ao%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+     "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-i-photomode-us/ccd1317057a74a31b6b064ff876564ac~tplv-photomode-image.jpeg?dr=9616&x-expires=1792944000&x-signature=NS2gw6P14W1ZkjPgRE%2B9rB8v7ao%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+    },
+    {
+     "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-i-photomode-us/3abdaa0671254e5f82760fedb5c1ea91~tplv-photomode-image.jpeg?dr=9616&x-expires=1792944000&x-signature=qZvaXrstWB%2Bv3PhuSVW3vLttD9s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+     "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-i-photomode-us/3abdaa0671254e5f82760fedb5c1ea91~tplv-photomode-image.jpeg?dr=9616&x-expires=1792944000&x-signature=qZvaXrstWB%2Bv3PhuSVW3vLttD9s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+    }
+   ],
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7439083929962941752",
+   "text": "Es tan ✨fetch✨ que entendí la referencia 💅 #UnMuñecoDeNieveParaDerretirse #ChicasPesadas #Fetch #LindsayLohan #Gretchen #PeliculasNetflix #Navidad #Netflix #fyp",
+   "textLanguage": "es",
+   "createTime": 1732046706,
+   "createTimeISO": "2024-11-19T20:05:06.000Z",
+   "isAd": true,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "original sound - Netflix Latinoamérica",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/8beaa59fef65ddc6df8e471aa97d62f3/6adbe665/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/oMBLJjB7PcOfeXI58M1qJd6iD02iIUnHBMQC3a/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThwYMFGXq8Zmo&mime_type=audio_mpeg&rc=aDo8ZmhnNDg1ZGk5OWk6ZEBpM3Q3ZHA5cndodjMzNzU8M0BeLjJeYmAtNmMxLWBeMmI0YSNuYmszMmRjcnJgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165728702BAC574E6D0D4C3D99&btag=e000b0000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7439083924464569144"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7439083929962941752",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 13,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/okE8IAgAK7QnAuBzNiA3fT9XVa3BtiAoEHnVBp~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=x4pCc9Qu2axRlR7Vh%2Bh0ARBIjFw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/b940a5a6e67123c7668baa5cc740d29f/6ade3505/video/tos/useast2a/tos-useast2a-v-0068/fff328dbc46746a6a1d6ca11dad960d7/?a=1988&bti=ODszNWYuMDE6&&bt=16491&ft=aEKq_qT0mIoPD12cFQ6I3wUHCcAbMeF~O5&mime_type=video_mp4&rc=cnF8b2hsc2d3SkBwaHIxaDFybndmajk6ZW05cjhodjMzNzgzM0Bpajk6ZW05cjhodjMzNzgzM0BjRl5Nc3FePmJKYSNvYF90aHFmOiM1MXJpMmQ0bXJgLS1kLzZzYSM1MXJpMmQ0bXJgLS1kLzZzcw%3D%3D&l=20261023165728702BAC574E6D0D4C3D99&btag=e00070000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:big_caption",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b940a5a6e67123c7668baa5cc740d29f/6ade3505/video/tos/useast2a/tos-useast2a-v-0068/fff328dbc46746a6a1d6ca11dad960d7/?a=1988&bti=ODszNWYuMDE6&&bt=16491&ft=aEKq_qT0mIoPD12cFQ6I3wUHCcAbMeF~O5&mime_type=video_mp4&rc=cnF8b2hsc2d3SkBwaHIxaDFybndmajk6ZW05cjhodjMzNzgzM0Bpajk6ZW05cjhodjMzNzgzM0BjRl5Nc3FePmJKYSNvYF90aHFmOiM1MXJpMmQ0bXJgLS1kLzZzYSM1MXJpMmQ0bXJgLS1kLzZzcw%3D%3D&l=20261023165728702BAC574E6D0D4C3D99&btag=e00070000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/okE8IAgAK7QnAuBzNiA3fT9XVa3BtiAoEHnVBp~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=x4pCc9Qu2axRlR7Vh%2Bh0ARBIjFw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 48500,
+   "shareCount": 1461,
+   "playCount": 4900000,
+   "collectCount": 3044,
+   "commentCount": 272,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "unmuñecodenieveparaderretirse",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "chicaspesadas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fetch",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "lindsaylohan",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "gretchen",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "peliculasnetflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "navidad",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "fyp",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7438712035485011255",
+   "text": "Este año, la lista de los que se portan mal es corta y dulce 😏🎤 'A Nonsense Christmas with Sabrina Carpenter' llega a #Netflix el 6 de diciembre a las 8 p.m. MEX. #SabrinaCarpenter",
+   "textLanguage": "es",
+   "createTime": 1731991500,
+   "createTimeISO": "2024-11-19T04:45:00.000Z",
+   "isAd": true,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=f20df69d&idc=useast5"
+   },
+   "musicMeta": {
+    "musicName": "sonido original - Netflix Latinoamérica",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/ca04d4c35a02e495809aeaf38a8feae1/6adbe6a2/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/o4xdSQ5YGfgpzCOvgIeoEWgQtLtiCOCoyS6Tf3/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThwYMFGXq8Zmo&mime_type=audio_mpeg&rc=NWY2O2lnZmllOjVmZzY1N0BpanF5cG45cmlzdjMzNzU8M0BiNTEuMTU0Xi4xMy0uXl8vYSNyYTJpMmQ0bnFgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165728702BAC574E6D0D4C3D99&btag=e00090000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7438712089328438072"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7438712035485011255",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 74,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oksKmnAFEEFVo1AB5mnC7DYCOINUJWAfQAeFAV~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=FTS2HUYA0N3QT8q3ny7%2FIhHjJKg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/5418ebfd7467cb0a5cbc96b18fb5fe0a/6ade3542/video/tos/useast2a/tos-useast2a-v-0068/2c4ab696f5d24846938984aa9dc5a82a/?a=1988&bti=ODszNWYuMDE6&&bt=24442&ft=aEKq_qT0mIoPD12cFQ6I3wUHCcAbMeF~O5&mime_type=video_mp4&rc=amRkOWs5cnlzdjMzNzgzM0BpamRkOWs5cnlzdjMzNzgzM0BwY2pvMmQ0Y3FgLS1kLzZzYSNwY2pvMmQ0Y3FgLS1kLzZzcw%3D%3D&l=20261023165728702BAC574E6D0D4C3D99&btag=e00050000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:big_caption",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5418ebfd7467cb0a5cbc96b18fb5fe0a/6ade3542/video/tos/useast2a/tos-useast2a-v-0068/2c4ab696f5d24846938984aa9dc5a82a/?a=1988&bti=ODszNWYuMDE6&&bt=24442&ft=aEKq_qT0mIoPD12cFQ6I3wUHCcAbMeF~O5&mime_type=video_mp4&rc=amRkOWs5cnlzdjMzNzgzM0BpamRkOWs5cnlzdjMzNzgzM0BwY2pvMmQ0Y3FgLS1kLzZzYSNwY2pvMmQ0Y3FgLS1kLzZzcw%3D%3D&l=20261023165728702BAC574E6D0D4C3D99&btag=e00050000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oksKmnAFEEFVo1AB5mnC7DYCOINUJWAfQAeFAV~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=FTS2HUYA0N3QT8q3ny7%2FIhHjJKg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 79800,
+   "shareCount": 6478,
+   "playCount": 2100000,
+   "collectCount": 5029,
+   "commentCount": 403,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "sabrinacarpenter",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  }
+ ]
+}

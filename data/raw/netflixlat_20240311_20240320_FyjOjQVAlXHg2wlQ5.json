@@ -1,0 +1,599 @@
+{
+ "account": "netflixlat",
+ "window_start": "2024-03-11",
+ "window_end": "2024-03-20",
+ "run_id": "FyjOjQVAlXHg2wlQ5",
+ "extracted_at_utc": "2026-10-23T16:52:41.953Z",
+ "actor_input": {
+  "profiles": [
+   "netflixlat"
+  ],
+  "profileScrapeSections": [
+   "videos"
+  ],
+  "profileSorting": "latest",
+  "resultsPerPage": 4,
+  "oldestPostDateUnified": "2024-03-11",
+  "newestPostDate": "2024-03-20",
+  "excludePinnedPosts": true,
+  "shouldDownloadVideos": false,
+  "shouldDownloadCovers": false,
+  "shouldDownloadSlideshowImages": false,
+  "shouldDownloadAvatars": false,
+  "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+  "commentsPerPost": 0,
+  "maxFollowersPerProfile": 0,
+  "maxFollowingPerProfile": 0
+ },
+ "items": [
+  {
+   "id": "7347994327211068677",
+   "text": "El drama viene fueeeeeeerte 😱💋  ¡Ábranse perras! La segunda temporada de 'Siempre Reinas' ya está disponible.\n#SiempreReinas #volviPerras #netflix",
+   "textLanguage": "es",
+   "createTime": 1710867600,
+   "createTimeISO": "2024-03-19T17:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Temporada 2. Siempre reinas.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/a2927af23dc43840c3edd185427acc71/6adbe54c/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/osTvHClfE2FYyGfLcqSLIPq8QCmeQ4QylgGooD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVKMFGXq8Zmo&mime_type=audio_mpeg&rc=OTZpZjVnN2ZkNjZpOjg6Z0BpM3N5aHc5cnZvcTMzNzU8M0BfXi5hXzFhXi0xYV9gYWA0YSM0XmFkMmRrMHBgLS1kMTZzcw%3D%3D&vvpl=1&l=20261023165246701683FE7FA3F833D830&btag=e000b0000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "musicId": "7347994367209655046"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7347994327211068677",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 14,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/ow0Qg3eI4E3UCVLAyFVuEkEe5D3bfYAarBCGvS~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=nkaX6vPa11XJcTf%2FFHcgDSEWSYc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/ow0Qg3eI4E3UCVLAyFVuEkEe5D3bfYAarBCGvS~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=nkaX6vPa11XJcTf%2FFHcgDSEWSYc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+   },
+   "diggCount": 1078,
+   "shareCount": 24,
+   "playCount": 52000,
+   "collectCount": 45,
+   "commentCount": 66,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "siemprereinas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "volviperras",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7348531096335830277",
+   "text": "A Eddie y sus miradas yo les rezo 🛐✨ #LosCaballeros #TheGentlemen #TheoJames #TheoJamesEdit #Crush #Eddie #GuyRitchie #Accion #Series #TikTokMeHizoVer #SeriesDeNetflix #Netflix #ParaTi",
+   "textLanguage": "es",
+   "createTime": 1710972000,
+   "createTimeISO": "2024-03-20T22:00:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Edit de Eddie. Los caballeros.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/b4c772154904e57e8c9f273d63d52f1a/6adbe553/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/owCKEOf99XPW0onKQLQMej8qYeF2gRuwCS7dhT/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVKMFGXq8Zmo&mime_type=audio_mpeg&rc=NmVoaWdpOTo7Ojg5ZmRlO0BpanlobXk5cmVtcTMzNzU8M0AuLV4tMTZgX2MxMjU1LjRiYSNuZC5qMmRraHFgLS1kMTZzcw%3D%3D&vvpl=1&l=2026102316524545E84B2D8F37314439ED&btag=e000b8000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7348531197093153541"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7348531096335830277",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 21,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oI7qZAqCVItAhJOf8DEAF9BlAxHiiBJZCQ40Of~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=%2BG4I5jmPuRhp2XV9MbIhuJU57aM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oI7qZAqCVItAhJOf8DEAF9BlAxHiiBJZCQ40Of~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=%2BG4I5jmPuRhp2XV9MbIhuJU57aM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 30600,
+   "shareCount": 851,
+   "playCount": 497500,
+   "collectCount": 3967,
+   "commentCount": 197,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "loscaballeros",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "thegentlemen",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "theojames",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "theojamesedit",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "crush",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "eddie",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "guyritchie",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "accion",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "series",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "tiktokmehizover",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "seriesdenetflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parati",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7348466170615319813",
+   "text": "Que empiecen a caer las hojas 🍂🍂🍂.  ¡La temporada 3 de 'Heartstopper' llega a Netflix en octubre! #Heartstopper #Heartstopper3 #NickYCharlie #KitConnor #JoeLocke #CharlieSpring #NickNelson #Series #Netflix #ParaTi",
+   "textLanguage": "es",
+   "createTime": 1710948110,
+   "createTimeISO": "2024-03-20T15:21:50.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Detrás de cámaras. Temporada 3. Heartstopper.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/721315fcc9322741e79c5bb01c7ba4ee/6adbe589/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/oACTXzEYQCgLZtefvfFS1H3o458FdoEjDCvTg5/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVKMFGXq8Zmo&mime_type=audio_mpeg&rc=O2Q0OjU5aWY0MzlpaWY1NEBpM2Vld3Y5cjlpcTMzNzU8M0AwYC9eMi41XjMxYi9iXjAzYSNyNXBsMmRjcnFgLS1kMTZzcw%3D%3D&vvpl=1&l=2026102316524545E84B2D8F37314439ED&btag=e00088000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7348466781462563590"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7348466170615319813",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 75,
+    "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oI1apFErSDLHedE7fgAwAmujIfvpzlCEuCQAvA~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=i4LsW%2F%2B%2FmrSvW9XeO4IlsyZoP7o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/9ba34bc2b00d6b29e3599209d9919aee/6ade3429/video/tos/useast2a/tos-useast2a-v-0068/27c6673a1faa4cd9a131aee023710ad1/?a=1988&bti=ODszNWYuMDE6&&bt=1160&ft=aEKq_qT0mIoPD12STQ6I3wUtZyAbMeF~O5&mime_type=video_mp4&rc=Mzk0PG85cmppcTMzNzgzM0BpMzk0PG85cmppcTMzNzgzM0A2MGVxMmRjbnFgLS1kLzZzYSM2MGVxMmRjbnFgLS1kLzZzcw%3D%3D&l=2026102316524545E84B2D8F37314439ED&btag=e00050000",
+      "source": "ASR",
+      "sourceUnabbreviated": "automatic speech recognition",
+      "version": "1:llm",
+      "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9ba34bc2b00d6b29e3599209d9919aee/6ade3429/video/tos/useast2a/tos-useast2a-v-0068/27c6673a1faa4cd9a131aee023710ad1/?a=1988&bti=ODszNWYuMDE6&&bt=1160&ft=aEKq_qT0mIoPD12STQ6I3wUtZyAbMeF~O5&mime_type=video_mp4&rc=Mzk0PG85cmppcTMzNzgzM0BpMzk0PG85cmppcTMzNzgzM0A2MGVxMmRjbnFgLS1kLzZzYSM2MGVxMmRjbnFgLS1kLzZzcw%3D%3D&l=2026102316524545E84B2D8F37314439ED&btag=e00050000"
+     }
+    ],
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/oI1apFErSDLHedE7fgAwAmujIfvpzlCEuCQAvA~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=i4LsW%2F%2B%2FmrSvW9XeO4IlsyZoP7o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 93900,
+   "shareCount": 4065,
+   "playCount": 517700,
+   "collectCount": 11334,
+   "commentCount": 771,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "Heartstopper",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "Heartstopper3",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "NickYCharlie",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "KitConnor",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "JoeLocke",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "CharlieSpring",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "NickNelson",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "Series",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "Netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "ParaTi",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  },
+  {
+   "id": "7348152468015992070",
+   "text": "Mucho cuidado, porque Ester Expósito se robará tu cora 😌 ¿Ya están viendo 'Bandidos'? #BandidosNetflix #EsterExposito #EsterExpositoEdit #Crush #Disfraces #Disfraz #Cosplay #Accion #Aventura #SeriesMexicanas #TikTokMeHizoVer #Series #Netflix #ParaTi",
+   "textLanguage": "es",
+   "createTime": 1710876600,
+   "createTimeISO": "2024-03-19T19:30:00.000Z",
+   "isAd": false,
+   "hasTikTokShopProduct": false,
+   "authorMeta": {
+    "id": "6818248596120192005",
+    "name": "netflixlat",
+    "profileUrl": "https://www.tiktok.com/@netflixlat",
+    "nickName": "Netflix Latinoamérica",
+    "verified": true,
+    "signature": "Inscríbete para participar en la temporada 2 de 'Habilidad física 100: México' 👇",
+    "bioLink": "http://www.100mxcasting.com",
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "commerceUserInfo": {
+     "commerceUser": true,
+     "category": "Media & Entertainment",
+     "categoryButton": false
+    },
+    "privateAccount": false,
+    "roomId": "",
+    "ttSeller": false,
+    "createTime": 1587497319,
+    "hasActiveStory": false,
+    "following": 456,
+    "friends": 226,
+    "fans": 42800000,
+    "heart": 1300000000,
+    "video": 4565,
+    "digg": 0,
+    "followDatasetUrl": null,
+    "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
+   },
+   "musicMeta": {
+    "musicName": "Disfraces de Lilí. Bandidos.",
+    "musicAuthor": "Netflix Latinoamérica",
+    "musicOriginal": true,
+    "playUrl": "https://v16m.tiktokcdn-us.com/73c79cfb70e9f4b4175a1829f8b29848/6adbe551/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/oEXWHfENIEDZlzuCe4Lo5DdC8Mw3SsFfgEsFbT/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVKMFGXq8Zmo&mime_type=audio_mpeg&rc=OzdoaGY6Njw3ZmRkaTxpOUBpajY5Z3k5cm94cTMzNzU8M0A1Mi1gMi1hXjQxLl4xYzEtYSMzbG9qMmRrMHBgLS1kMTZzcw%3D%3D&vvpl=1&l=2026102316524545E84B2D8F37314439ED&btag=e000b8000",
+    "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2e191f3cf648a594d01d5befc93ed090~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24108213&x-expires=1792944000&x-signature=2qYH%2FPL8Pv1Zttpm7DkDHRuqoCk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "musicId": "7348152580973415173"
+   },
+   "webVideoUrl": "https://www.tiktok.com/@netflixlat/video/7348152468015992070",
+   "videoMeta": {
+    "height": 1024,
+    "width": 576,
+    "duration": 19,
+    "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/ocD8SElIMfaI8E4FgQ8RAKAAzWefALCEV3RrK5~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=8eO1pzRJQeus%2BdNB%2Fc4%2F69R2T4o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "definition": "540p",
+    "format": "mp4",
+    "subtitleLinks": null,
+    "transcriptionLink": null,
+    "aiVideoDescription": null,
+    "aiVideoSummary": null,
+    "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-p-0068/ocD8SElIMfaI8E4FgQ8RAKAAzWefALCEV3RrK5~tplv-tiktokx-origin.image?dr=9636&x-expires=1792944000&x-signature=8eO1pzRJQeus%2BdNB%2Fc4%2F69R2T4o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+   },
+   "diggCount": 37800,
+   "shareCount": 1466,
+   "playCount": 1900000,
+   "collectCount": 6695,
+   "commentCount": 216,
+   "repostCount": 0,
+   "mentions": [],
+   "detailedMentions": [],
+   "hashtags": [
+    {
+     "id": null,
+     "name": "bandidosnetflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "esterexposito",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "esterexpositoedit",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "crush",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "disfraces",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "disfraz",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "cosplay",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "accion",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "aventura",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "seriesmexicanas",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "tiktokmehizover",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "series",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "netflix",
+     "title": null,
+     "cover": null
+    },
+    {
+     "id": null,
+     "name": "parati",
+     "title": null,
+     "cover": null
+    }
+   ],
+   "effectStickers": [],
+   "isSlideshow": false,
+   "isPinned": false,
+   "isSponsored": false,
+   "shortDramaSeriesInfo": null,
+   "mediaUrls": [],
+   "input": "netflixlat",
+   "fromProfileSection": "videos",
+   "isStory": false,
+   "commentsDatasetUrl": null
+  }
+ ]
+}
